@@ -10,7 +10,7 @@ __pycache__/
 # Reports the skill writes when it is run inside this repository
 /razor-report.md
 
-# Scratch output from `claude plugin eval`. Runs worth keeping are copied to evals/runs/.
+# Full transcripts of evaluation runs. They are large and contain local paths.
 evals/results/
 
 # Local Claude Code settings and secrets

@@ -1,0 +1,1 @@
+{ "name": "lost-property", "private": true, "type": "module", "dependencies": { "@anthropic-ai/sdk": "*", "pg": "*" } }

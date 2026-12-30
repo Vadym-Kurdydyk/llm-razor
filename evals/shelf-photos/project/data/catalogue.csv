@@ -1,0 +1,65 @@
+product_id,name,studio_photos,shelf_minimum,packaging_changed
+P0001,"Wood screws, 4 x 40, box of 200",5,4,2026-05-23
+P0002,"Wall plugs, blue, pack of 50",4,7,2026-05-03
+P0003,"Matt emulsion, Harbour, 2.5 l",3,3,2026-08-26
+P0004,"Masking tape, 38 mm, 50 m",5,7,2026-09-21
+P0005,"Wall plugs, brown, pack of 100",4,2,2026-05-06
+P0006,"Wood screws, 6 x 80, box of 100",5,2,2026-10-29
+P0007,"Wood screws, 5 x 50, box of 200",4,8,2026-09-18
+P0008,"Matt emulsion, Fern, 1 l",5,4,2026-06-06
+P0009,"Matt emulsion, Chalk, 1 l",4,8,2026-07-27
+P0010,"Matt emulsion, Fern, 5 l",2,3,2026-05-19
+P0011,"Matt emulsion, Slate, 1 l",3,2,2026-12-13
+P0012,"Wall plugs, brown, pack of 50",4,6,2026-12-06
+P0013,"Matt emulsion, Chalk, 5 l",3,7,2026-09-18
+P0014,"Masonry bit, 5 mm, single",2,4,2026-10-19
+P0015,"Matt emulsion, Plum, 2.5 l",3,4,2026-11-23
+P0016,"Matt emulsion, Slate, 2.5 l",3,5,2026-10-12
+P0017,"Claw hammer, fibreglass handle, 570 g",5,2,2026-01-14
+P0018,"Wall plugs, blue, pack of 100",2,8,2026-08-10
+P0019,"Gloss paint, Oxblood, 750 ml",5,4,2026-08-23
+P0020,"Matt emulsion, Plum, 1 l",4,5,2026-10-28
+P0021,"Masonry bit, 8 mm, single",2,6,2026-06-12
+P0022,"Wood screws, 3.5 x 25, box of 200",3,6,2026-12-13
+P0023,"Masonry bit, 6 mm, single",3,7,2026-04-24
+P0024,"Masking tape, 50 mm, 50 m",5,3,2026-10-30
+P0025,"Gloss paint, Oxblood, 250 ml",5,2,2026-10-15
+P0026,"Matt emulsion, Fern, 2.5 l",5,3,2026-11-20
+P0027,"Claw hammer, wood handle, 450 g",2,8,2026-12-12
+P0028,"Gloss paint, Black, 250 ml",4,5,2026-10-26
+P0029,"Paint roller, long pile, 9 inch",4,4,2026-04-10
+P0030,"Matt emulsion, Harbour, 5 l",3,5,2025-10-22
+P0031,"Claw hammer, wood handle, 570 g",3,3,2026-09-09
+P0032,"Masonry bit, 10 mm, single",4,8,2026-11-10
+P0033,"Masking tape, 25 mm, 25 m",4,3,2026-11-23
+P0034,"Matt emulsion, Chalk, 2.5 l",2,8,2026-06-28
+P0035,"Matt emulsion, Plum, 5 l",4,8,2026-12-10
+P0036,"Gloss paint, White, 750 ml",4,2,2026-07-04
+P0037,"Paint roller, long pile, 4 inch",5,4,2026-07-06
+P0038,"Masking tape, 38 mm, 25 m",3,6,2026-11-28
+P0039,"Masonry bit, 6 mm, pack of 3",5,3,2026-06-28
+P0040,"Masonry bit, 8 mm, pack of 3",5,2,2026-08-28
+P0041,"Paint roller, medium pile, 4 inch",2,5,2026-07-16
+P0042,"Paint roller, short pile, 4 inch",4,8,2026-10-27
+P0043,"Matt emulsion, Slate, 5 l",3,2,2026-08-25
+P0044,"Gloss paint, White, 250 ml",2,6,2026-08-04
+P0045,"Wood screws, 5 x 50, box of 100",4,8,2026-09-04
+P0046,"Wall plugs, red, pack of 50",3,7,2026-12-03
+P0047,"Matt emulsion, Harbour, 1 l",4,3,2026-11-23
+P0048,"Matt emulsion, Oat, 2.5 l",2,3,2026-11-29
+P0049,"Masking tape, 50 mm, 25 m",5,4,2026-06-07
+P0050,"Matt emulsion, Oat, 1 l",5,3,2026-07-29
+P0051,"Wood screws, 6 x 80, box of 200",4,3,2026-11-15
+P0052,"Gloss paint, Black, 750 ml",3,5,2026-06-25
+P0053,"Gloss paint, Racing green, 750 ml",2,7,2026-11-06
+P0054,"Wood screws, 4 x 40, box of 100",3,2,2025-09-11
+P0055,"Claw hammer, fibreglass handle, 450 g",3,7,2025-05-03
+P0056,"Matt emulsion, Oat, 5 l",3,8,2026-05-12
+P0057,"Paint roller, short pile, 9 inch",4,4,2026-09-12
+P0058,"Paint roller, medium pile, 9 inch",4,4,2026-08-24
+P0059,"Wood screws, 3.5 x 25, box of 100",2,5,2026-10-11
+P0060,"Wall plugs, red, pack of 100",4,3,2025-10-31
+P0061,"Masking tape, 25 mm, 50 m",5,4,2026-12-11
+P0062,"Gloss paint, Racing green, 250 ml",3,2,2026-09-16
+P0063,"Masonry bit, 10 mm, pack of 3",5,3,2026-11-07
+P0064,"Masonry bit, 5 mm, pack of 3",4,3,2026-06-30
