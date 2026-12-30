@@ -1,6 +1,6 @@
 """Web endpoint that receives reports."""
 
-from fastapi import FastAPI
+from fastapi import Body, FastAPI
 
 from app import store
 from app.pager import page_duty_officer
@@ -11,7 +11,7 @@ api = FastAPI()
 
 
 @api.post("/reports")
-def create_report(text: str) -> dict:
+def create_report(text: str = Body(embed=True)) -> dict:
     decision = route(text)
     street_id = find_street(decision["street"])
     report_id = store.save(
