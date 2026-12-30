@@ -41,6 +41,8 @@ If nobody can answer, because the session is not interactive or the user said to
 
 ## Step 2: Plan
 
+**Measure what is free.** If the project holds data, count and test on it now, locally: how often logged LLM answers were corrected, how many inputs a rule or a small classifier gets right. One local measurement settles more than a page of reasoning. Keep such scripts in a temporary folder outside the project. Anything that costs money or uploads data still needs a yes.
+
 Four roles build the plan. Their checklists are in `${CLAUDE_PLUGIN_ROOT}/agents/`: `planner.md`, `data-scout.md`, `feasibility.md`, `skeptic.md`. They refer to a plugin root folder, which is `${CLAUDE_PLUGIN_ROOT}`.
 
 The order matters. Feasibility needs the scout's findings, because labelling is often the largest part of the effort.
@@ -59,6 +61,8 @@ If the project has more than about five AI calls, or a verdict depends on a ques
 ### Full mode
 
 Each role is a separate agent, so the skeptic does not have to defend its own plan. Before starting, tell the user it runs 4 to 12 agents and uses far more tokens than quick mode.
+
+Do not read the four checklists yourself, because each agent already has its own. Agents cannot run code, so do the measuring in this session and pass them the results.
 
 Agents run in the background. After starting one, wait for its report. Never guess what it will say or continue without it. Agents cannot ask the user anything, so collect their open questions and ask them yourself.
 
@@ -139,7 +143,7 @@ Write `razor-report.md` in the project root, using the template below. If the fi
 <Links with the date opened. License lines quoted.>
 ```
 
-Leave out sections that do not apply. A one-call project should get a one-page report.
+Leave out sections that do not apply. Keep it to about 600 words for a project with one or two AI calls, and 1,200 for a larger one, not counting tables and sources. People act on a short report and skim a long one, so cut detail that would not change what the user does next. Put bugs you noticed on the way in one short list under the verdict.
 
 ## Step 4: Quick proof
 

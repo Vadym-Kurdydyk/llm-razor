@@ -48,3 +48,5 @@ Separately from this ladder, always consider **cheaper LLM use** for jobs that s
 - **A detector where a position is fixed.** If the form always has the total in the same box, crop the box.
 - **Judging a method on easy inputs.** Rules that handle most inputs may fail on exactly the ones that matter. Look at what is left over, and who handles it.
 - **A regular expression for a solved format.** Dates, email addresses, URLs and phone numbers have libraries that already know the odd cases.
+- **Rejecting the simple method after one try.** A first set of rules is a draft. Read the inputs it got wrong, fix what is cheap to fix, and check it once more on inputs you have not looked at. Otherwise you are measuring the attempt and not the method.
+- **Trusting a random split when the data repeats itself.** If many inputs share the same wording or template, near-copies land on both sides of the split and the score is too high. Holding out whole wordings gives a score that is too low. Report both and say which one real traffic resembles.

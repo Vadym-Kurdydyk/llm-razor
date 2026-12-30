@@ -16,31 +16,60 @@ KINDS = ["Road", "Street", "Lane", "Avenue"]
 STREETS = sorted({f"{n} {k}" for n in NAMES for k in random.sample(KINDS, 2)})
 SHORT = {"Road": "rd", "Street": "st", "Lane": "ln", "Avenue": "ave"}
 
-# (weight, problems). Some problems are ambiguous on purpose.
+# (weight, sentence patterns, words to fill in). Combined, these give thousands of wordings, so a
+# method cannot do well by memorising phrases. Some reports avoid the obvious word on purpose.
 PROBLEMS = {
-    "roads": (24, ["huge pothole", "pavement slab sticking up, my mum tripped", "stop sign knocked over",
-        "road markings worn away at the crossing", "hole in the road getting bigger every week",
-        "kerb broken by a lorry", "tarmac crumbling near the bus stop", "sign pointing the wrong way",
-        "road surface sunk after the pipe work", "car damaged by the state of the road"]),
-    "waste": (26, ["bins not collected again", "recycling missed for two weeks", "someone dumped a sofa",
-        "public bin overflowing", "fly tipping behind the garages", "bags ripped open and rubbish everywhere",
-        "green bin was skipped", "old fridge left on the grass", "glass all over by the bottle bank",
-        "garden waste never picked up"]),
-    "lighting": (15, ["street light out", "lamp flickering all night", "three lights in a row not working",
-        "light stays on all day", "lamp post leaning over the path", "very dark by the bus stop, bulb gone",
-        "lamp post cover missing and wires showing", "lit sign at the crossing is dead"]),
-    "parks": (12, ["branch hanging over the path", "swing broken in the playground", "grass not cut for months",
-        "tree roots lifting the pavement", "bench smashed", "tree down across the path",
-        "nettles taking over the playground", "gate to the park stuck shut"]),
-    "water": (12, ["water coming up through the road", "drain blocked and it floods when it rains",
-        "sewage smell from the drain", "leak running down the hill for days", "manhole cover missing",
-        "drain cover rattles and water pools", "flooded underpass", "burst pipe"]),
-    "noise": (8, ["music until 3am every weekend", "building work starting at 5am", "car alarm going for hours",
-        "pub garden very loud", "generator humming all night", "dogs barking all day next door"]),
-    "animals": (1, ["dead fox by the road", "injured swan", "stray dog running in traffic", "dead badger"]),
-    "scooters": (2, ["rental scooters blocking the pavement", "pile of hire bikes outside my door",
-        "scooter dumped in the flower bed", "rental bike left across the ramp"]),
+    "roads": (24, ["{a} {b}", "{b}: {a}", "{c}", "{a} {b}, {c}", "there's {a} and it's {b}"], {
+        "a": ["pothole", "a pavement slab", "the kerb", "a stop sign", "the zebra crossing paint", "tarmac", "a direction sign",
+              "the cycle lane surface", "a bollard", "the speed bump", "a crack in the carriageway", "the give way line"],
+        "b": ["getting deeper", "broken up", "sticking up", "nearly worn away", "knocked over", "loose", "pointing the wrong way", "crumbling"],
+        "c": ["my tyre burst going over it", "I tripped and hurt my knee", "cyclists have to swerve round it", "bus nearly lost a wheel",
+              "you can't tell who has priority any more", "my wheelchair gets stuck there", "whole surface has sunk since the cable people left"]}),
+    "waste": (26, ["{a} {b}", "{c}", "{a} {b}, {c}", "why is {a} {b}"], {
+        "a": ["the recycling", "our green bin", "the food caddy", "garden waste", "the public bin", "a pile of black bags", "an old sofa",
+              "a fridge", "builders rubble", "the bottle bank", "a mattress", "cardboard"],
+        "b": ["not picked up again", "skipped for the second week", "overflowing", "dumped behind the garages", "left on the verge",
+              "ripped open by foxes", "still sitting there since Monday", "blowing everywhere"],
+        "c": ["the lorry drove straight past us", "it stinks and there are rats", "neighbours all got theirs emptied, not us",
+              "someone in a van tipped it at night", "crew said it was contaminated but it wasn't", "people keep adding to the heap"]}),
+    "lighting": (15, ["{a} {b}", "{c}", "{a} {b}, {c}"], {
+        "a": ["street light", "lamp post", "the lamp outside my window", "a row of lights", "the light by the bus stop", "underpass lights", "the lit crossing sign"],
+        "b": ["out", "flickering", "on all day", "leaning over", "buzzing", "dim since the storm", "has its cover off and wires showing"],
+        "c": ["pitch black walking home", "can't see the steps after 5pm", "it shines right into the bedroom", "number on the column is 4417",
+              "whole street went dark last night", "my daughter won't walk there in the evening"]}),
+    "parks": (12, ["{a} {b}", "{c}", "{a} {b}, {c}"], {
+        "a": ["a big branch", "the swing", "the grass", "a bench", "the climbing frame", "a dead tree", "the park gate", "the hedge", "the slide"],
+        "b": ["hanging over the path", "snapped", "not cut for months", "smashed up", "rotten", "stuck shut", "covered in nettles", "about to come down"],
+        "c": ["roots are lifting my garden wall", "toddlers were playing right under it", "we can't use the football pitch",
+              "football goal has no net and sharp hooks", "the flower beds have been trampled"]}),
+    "water": (12, ["{a} {b}", "{c}", "{a} {b}, {c}"], {
+        "a": ["a drain", "the gully", "a manhole cover", "the underpass", "the stream", "water main", "a sewer"],
+        "b": ["blocked", "flooded", "missing", "overflowing when it rains", "leaking for days", "smelling terrible", "rattling every time a car goes over"],
+        "c": ["water is bubbling up between the paving", "my cellar is filling up", "toilet paper all over the path",
+              "it froze last night and now it's an ice rink", "no pressure in the taps and the road is soaked"]}),
+    "noise": (8, ["{a} {b}", "{c}", "{a} {b}, {c}"], {
+        "a": ["music", "a house party", "building work", "a car alarm", "the pub garden", "a generator", "next door's dog", "drilling"],
+        "b": ["until 3am", "from 5am", "every weekend", "going for hours", "all night", "so loud the windows shake"],
+        "c": ["haven't slept in a week", "I can hear every word through the wall", "asked them to stop and they laughed", "baby wakes up every time it starts"]}),
+    "animals": (1, ["{a} {b}", "{c}"], {
+        "a": ["a fox", "a swan", "a badger", "a dog with no collar", "a deer", "a pigeon"],
+        "b": ["dead by the kerb", "with a hurt wing", "running between the cars", "stuck in the fence", "not moving"],
+        "c": ["something dead has been there for days", "poor thing is limping and won't let me near it"]}),
+    "scooters": (2, ["{a} {b}", "{c}"], {
+        "a": ["rental scooters", "hire bikes", "a pay-as-you-go scooter", "those green e-bikes", "a heap of e-scooters"],
+        "b": ["blocking the pavement", "dumped in the flower bed", "across the wheelchair ramp", "thrown in the canal", "outside my door again"],
+        "c": ["riders just drop them anywhere", "can't get the pram past them", "the app company never collects them"]}),
 }
+
+
+def describe(dept: str) -> str:
+    _, patterns, words = PROBLEMS[dept]
+    text = random.choice(patterns)
+    for slot, options in words.items():
+        text = text.replace("{" + slot + "}", random.choice(options))
+    return text
+
+
 CONFUSED = {"roads": ["water", "parks"], "waste": ["parks", "roads"], "lighting": ["roads"],
     "parks": ["roads", "waste"], "water": ["roads"], "noise": ["animals"], "animals": ["roads", "waste"],
     "scooters": ["roads", "waste"]}
@@ -68,10 +97,10 @@ for i in range(3000):
     day = date(2025, 12, 1) + timedelta(days=random.randrange(365))
     depts = [d for d in PROBLEMS if d != "scooters" or day >= date(2026, 10, 1)]
     dept = random.choices(depts, [PROBLEMS[d][0] * (3 if d == "scooters" else 1) for d in depts])[0]
-    problem = random.choice(PROBLEMS[dept][1])
+    problem = describe(dept)
     if random.random() < 0.05:  # two problems in one report
         other = random.choice([d for d in depts if d != dept])
-        problem += " and " + random.choice(PROBLEMS[other][1])
+        problem += " and " + describe(other)
     where = place(random.choice(STREETS)) if random.random() < 0.85 else ""
     text = typo(random.choice(OPEN) + problem + where + random.choice(CLOSE))
     guess = random.choice(CONFUSED[dept]) if random.random() < 0.08 else dept
