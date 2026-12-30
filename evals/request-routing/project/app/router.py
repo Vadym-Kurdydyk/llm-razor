@@ -46,7 +46,8 @@ client = anthropic.Anthropic()
 def route(report: str) -> dict:
     message = client.messages.create(
         model=MODEL,
-        max_tokens=600,
+        max_tokens=2000,
         messages=[{"role": "user", "content": PROMPT.format(report=report)}],
     )
-    return json.loads(message.content[0].text)
+    text = next(block.text for block in message.content if block.type == "text")
+    return json.loads(text)

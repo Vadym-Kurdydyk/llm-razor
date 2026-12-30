@@ -10,4 +10,4 @@ Kiln & Co runs pottery classes in 11 studios. People write in with all sorts of 
 
 Our accountant asked whether we are overpaying for AI. We would like to know if some of this can be done without it. The warm, personal tone is why customers come back, so we don't want to lose that. One developer, part time.
 
-`data/sent_replies.jsonl` holds a few recent examples. The full archive is in the database.
+`data/sent_replies.jsonl` holds a few recent examples, mostly ones a host changed. The full archive is in the database.

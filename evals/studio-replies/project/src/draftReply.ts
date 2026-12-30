@@ -13,7 +13,7 @@ export async function draftReply(
 ): Promise<string> {
   const response = await client.messages.create({
     model: "claude-opus-5-6",
-    max_tokens: 700,
+    max_tokens: 2000,
     messages: [
       {
         role: "user",
@@ -31,6 +31,7 @@ Write the reply in the language of the new message.`,
       },
     ],
   });
-  const block = response.content[0];
-  return block.type === "text" ? block.text : "";
+  const text = response.content.find((block) => block.type === "text");
+  if (!text) throw new Error(`No reply text for message ${message.id}`);
+  return text.text;
 }
