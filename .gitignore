@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+
+# Data collected by the tap. It can contain user data, so it never belongs in git.
+.llm-razor/
+
+# Reports the skill writes when it is run inside this repository
+/razor-report.md
+
+# Scratch output from `claude plugin eval`. Runs worth keeping are copied to evals/runs/.
+evals/results/
+
+# Local Claude Code settings and secrets
+.claude/settings.local.json
+.env
+.env.*
+!.env.example
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
