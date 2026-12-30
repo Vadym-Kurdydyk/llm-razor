@@ -176,11 +176,11 @@ For a job marked "later" because data is missing. The LLM keeps working while a 
 2. Agree the switch rule with the user now, before there are results to argue about.
 3. **Ask** the user to confirm the storage questions in `bridge.md`. Do not switch the tap on without those answers.
 4. Copy `${CLAUDE_SKILL_DIR}/scripts/tap.py` into the project and connect it at the LLM call. Python projects only. For other languages, describe the design.
-5. Add the data folder to `.gitignore`.
+5. Show the user how to switch it on (`LLM_RAZOR_TAP=1`), how to delete the data (delete the folder), and when to come back.
 
 ## Status
 
-For `/llm-razor status`. Run `python3 "${CLAUDE_SKILL_DIR}/scripts/status.py"` on the project's tap data folder. Report examples collected, examples checked by a person, the stage, and the distance to the goal. If the numbers point to giving up, say so. If there is no tap data, say that and offer a normal review.
+For `/llm-razor status`. Run `python3 "${CLAUDE_SKILL_DIR}/scripts/status.py"` on the project's tap data folder, usually `.llm-razor`. Report examples collected, examples checked by a person, the stage, and the distance to the goal. If the numbers point to giving up, say so. If there is no tap data, say that and offer a normal review.
 
 ## References
 

@@ -45,7 +45,13 @@ The tap is off by default. Ask the user to confirm:
 3. Whether some fields must be removed before saving
 4. That the LLM provider's terms allow the planned use of its outputs
 
-The data folder must be gitignored.
+The tap writes a `.gitignore` into its data folder, so the data cannot be committed by accident.
+
+## Using the scripts
+
+`tap.py` explains its settings at the top of the file. Connect `record` right after the LLM answers and `correct` wherever a user can fix the answer. Set `keep_days` to what the user agreed. Checked examples are deleted with the rest, so collection and checking must both fit inside that time.
+
+`status.py <folder> --sample 50` picks random examples and writes a file for a person to fill in. It hides the LLM's answer, because people tend to agree with an answer they can see.
 
 ## The switch rule
 
