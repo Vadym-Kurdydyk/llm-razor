@@ -1,0 +1,12 @@
+{
+  "name": "llm-razor",
+  "description": "The llm-razor plugin for Claude Code",
+  "owner": { "name": "Vadym Kurdydyk", "url": "https://github.com/Vadym-Kurdydyk" },
+  "plugins": [
+    {
+      "name": "llm-razor",
+      "source": "./",
+      "description": "Finds the parts of an AI app that don't need an LLM, and proves it."
+    }
+  ]
+}

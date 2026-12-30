@@ -1,0 +1,10 @@
+{
+  "name": "llm-razor",
+  "version": "0.1.0",
+  "description": "Finds the parts of an AI app that don't need an LLM, checks whether replacing them is realistic, and tests the best option.",
+  "author": { "name": "Vadym Kurdydyk", "url": "https://github.com/Vadym-Kurdydyk" },
+  "homepage": "https://github.com/Vadym-Kurdydyk/llm-razor",
+  "repository": "https://github.com/Vadym-Kurdydyk/llm-razor",
+  "license": "MIT",
+  "keywords": ["llm", "cost", "evaluation", "machine-learning"]
+}
