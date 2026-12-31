@@ -1,0 +1,10 @@
+{
+  "name": "skerry-notices",
+  "version": "1.6.0",
+  "private": true,
+  "type": "module",
+  "description": "Disruption notices for Skerry Line passengers",
+  "scripts": {
+    "dispatch": "node src/dispatch.js"
+  }
+}

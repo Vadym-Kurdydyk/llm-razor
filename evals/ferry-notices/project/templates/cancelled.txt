@@ -1,0 +1,1 @@
+Your Skerry Line sailing {route} at {scheduled} is cancelled. Please speak to pier staff about a later sailing or a refund. We are sorry for the disruption.

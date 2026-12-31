@@ -1,0 +1,1 @@
+Your Skerry Line sailing {route} at {scheduled} is delayed. Please wait at the pier and watch the board for the new time. We are sorry for the disruption.

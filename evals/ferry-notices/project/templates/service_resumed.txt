@@ -1,0 +1,1 @@
+Your Skerry Line sailing {route} at {scheduled} is running again. Please board when pier staff call your sailing. Thank you for waiting.

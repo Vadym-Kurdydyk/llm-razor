@@ -1,0 +1,13 @@
+{
+  "name": "lantern-holds",
+  "version": "1.4.0",
+  "private": true,
+  "description": "Seat holds for the Lantern Playhouse box office",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "typescript": "5.6.3"
+  }
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Hold seats — Lantern Playhouse</title>
+</head>
+<body>
+  <h1>Hold seats</h1>
+  <p>Choose a performance. Your mail app will open with the request filled in. Send it, and the box office will confirm the seats.</p>
+
+  <form id="hold-form">
+    <label>Show
+      <select name="show">
+        <option value="WREN">The Wren Letter</option>
+        <option value="ORCH">Copper Orchard</option>
+        <option value="FERRY">Night Ferry</option>
+        <option value="LAMP">The Lamp Room</option>
+      </select>
+    </label>
+    <label>Date
+      <input name="date" type="date" required>
+    </label>
+    <label>Seats
+      <input name="seats" type="number" min="1" max="6" value="2" required>
+    </label>
+    <label>Patron number
+      <input name="patron" required placeholder="P10482">
+    </label>
+    <button type="submit">Hold</button>
+  </form>
+
+  <script>
+    const form = document.getElementById("hold-form");
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const show = form.show.value;
+      const date = form.date.value;
+      const seats = form.seats.value;
+      const patron = form.patron.value.trim();
+      const body = "HOLD " + show + " " + date + " " + seats + " " + patron;
+      const href = "mailto:holds@lanternplayhouse.example"
+        + "?subject=" + encodeURIComponent("Seat hold")
+        + "&body=" + encodeURIComponent(body);
+      window.location.href = href;
+    });
+  </script>
+</body>
+</html>

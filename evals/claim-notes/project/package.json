@@ -1,0 +1,10 @@
+{
+  "name": "pebble-home-fnol",
+  "version": "1.6.2",
+  "private": true,
+  "description": "First notice of loss for Pebble & Co. Home",
+  "main": "src/intake.js",
+  "engines": {
+    "node": ">=18"
+  }
+}

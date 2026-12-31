@@ -1,0 +1,22 @@
+{
+  "order": [
+    "fire",
+    "theft",
+    "storm",
+    "freeze",
+    "escape_of_water",
+    "impact",
+    "glass",
+    "accidental_damage"
+  ],
+  "phrases": {
+    "fire": ["caught fire", "smoke damage", "flames"],
+    "theft": ["stolen", "broke in", "burglary"],
+    "storm": ["storm", "gale", "lightning"],
+    "freeze": ["froze", "frozen"],
+    "escape_of_water": ["burst pipe", "leak", "leaking"],
+    "impact": ["crashed into", "vehicle hit", "fell onto"],
+    "glass": ["smashed glass", "cracked pane"],
+    "accidental_damage": ["knocked over", "dropped the", "spilled"]
+  }
+}

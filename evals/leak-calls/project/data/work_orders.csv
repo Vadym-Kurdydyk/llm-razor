@@ -1,0 +1,21 @@
+reason,work_order,description
+burst_main,emergency_repair,Water coming out of a main in the road or a footpath
+leak_supply,leak_repair,A leak on the pipe between the main and the home
+no_water,supply_restore,No water at the tap and the neighbours are the same
+low_pressure,pressure_check,Water is running but the pressure is weak
+discoloured,water_quality_sample,Water looks brown orange or cloudy
+meter_fault,meter_exchange,The meter is damaged stopped or spinning with no tap open
+meter_read,meter_read,The customer wants a meter reading taken or checked
+high_bill,billing_review,The bill is much higher than usual
+payment,billing_query,A question about a payment balance or reminder
+move_in,account_open,A customer is moving in and needs an account
+move_out,account_close,A customer is moving out and wants the account closed
+blocked_sewer,sewer_clear,A drain or sewer is blocked and water is backing up
+sewage_flood,sewer_emergency,Sewage is coming up inside or outside the home
+manhole,manhole_repair,A manhole cover is loose broken or missing
+hydrant,hydrant_repair,A hydrant is leaking or has been hit
+stop_tap,stop_tap_repair,The stop tap outside the home will not turn or is leaking
+lead_pipe,lead_survey,The customer wants the supply pipe checked for lead
+appointment,appointment_change,The customer wants to change or cancel a booked visit
+frozen_pipe,frozen_pipe,A pipe has frozen and there is no water or a split
+noisy_pipe,noisy_pipe,Banging or whistling from the pipes

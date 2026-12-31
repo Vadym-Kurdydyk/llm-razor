@@ -1,0 +1,15 @@
+North Quay Marina
+
+Hello {guest_name},
+
+Your stay is confirmed.
+
+Boat: {boat_name}
+Berth: {berth_id}
+Arrival: {arrival}
+Departure: {departure}
+Shore power: {shore_power}
+
+Please call the office when you arrive. Tide times are on the board by the gate.
+
+North Quay Marina office

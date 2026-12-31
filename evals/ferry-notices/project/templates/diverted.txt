@@ -1,0 +1,1 @@
+Your Skerry Line sailing {route} at {scheduled} will use a different pier. Please follow the signs at the harbour. We are sorry for the disruption.
