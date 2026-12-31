@@ -5,7 +5,7 @@
     python3 evals/run.py --jobs 3           run everything that has no saved output yet
 
 Every run is a real model call on your account. Runs are not sandboxed: Claude gets a copy of the
-project in a temporary folder, may run Python, and does not load your personal settings. The expected
+project in a temporary folder, may run Python and Node, and does not load your personal settings. The expected
 answers and the other evaluation files are left out of the plugin copy it sees. Afterwards the
 transcript is searched for them, and a run that touched them is marked as leaked.
 
@@ -37,16 +37,17 @@ PROMPT = (
     f"reasonable assumptions and finish. Save your full answer as {REPORT} in the project folder."
 )
 TOOLS = ["Read", "Grep", "Glob", "Write", "Edit", "WebSearch", "WebFetch", "Agent", "SendMessage", "Skill",
-         "Bash(python3 *)"]
+         "Bash(python3 *)", "Bash(node *)"]
 
 
 def cases() -> list[str]:
     return sorted(path.parent.name for path in EVALS.glob("*/expected.md"))
 
 
-def command(arm: str, plugin: Path, budget: float) -> list[str]:
+def command(arm: str, plugin: Path, scratch: Path, budget: float) -> list[str]:
     prompt = f"/llm-razor full {PROMPT}" if arm == "full" else PROMPT
     parts = ["claude", "-p", prompt, "--model", MODEL, "--setting-sources", "project", "--strict-mcp-config",
+             "--add-dir", str(scratch), "--append-system-prompt", f"Keep any scratch files in {scratch}, nowhere else.",
              "--permission-mode", "acceptEdits", "--max-budget-usd", str(budget),
              "--output-format", "stream-json", "--verbose", "--allowedTools", *TOOLS]
     return parts if arm == "plain" else [*parts, "--plugin-dir", str(plugin)]
@@ -68,6 +69,13 @@ def summarise(lines: list[dict[str, Any]], transcript: str) -> dict[str, Any]:
     }
 
 
+def stray_files(lines: list[dict[str, Any]], base: Path) -> list[str]:
+    """Files written outside the run's own folder, where a later run could find them."""
+    written = {b["input"].get("file_path", "") for line in lines if line.get("type") == "assistant"
+               for b in line["message"]["content"] if b.get("type") == "tool_use" and b["name"] in ("Write", "Edit")}
+    return sorted(path for path in written if path.startswith("/") and not path.startswith(str(base)))
+
+
 def run(case: str, arm: str, number: int, budget: float, minutes: float) -> str:
     out = EVALS / "runs" / case / f"{arm}-{number}"
     with tempfile.TemporaryDirectory(prefix="run-") as temporary:
@@ -79,8 +87,9 @@ def run(case: str, arm: str, number: int, budget: float, minutes: float) -> str:
         scratch.mkdir()  # its own temporary folder, so that runs cannot find each other's scripts
         started = time.monotonic()
         try:
-            done = subprocess.run(command(arm, plugin, budget), cwd=project, env={**os.environ, "TMPDIR": str(scratch)},
-                                  stdin=subprocess.DEVNULL, capture_output=True, text=True, timeout=60 * minutes)
+            done = subprocess.run(command(arm, plugin, scratch, budget), cwd=project,
+                                  env={**os.environ, "TMPDIR": str(scratch)}, stdin=subprocess.DEVNULL,
+                                  capture_output=True, text=True, timeout=60 * minutes)
             transcript, error, crashed = done.stdout, done.stderr.strip()[-500:], done.returncode != 0
         except subprocess.TimeoutExpired as expired:
             transcript = expired.stdout.decode() if isinstance(expired.stdout, bytes) else expired.stdout or ""
@@ -106,7 +115,8 @@ def run(case: str, arm: str, number: int, budget: float, minutes: float) -> str:
         commit = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout
         meta = {"case": case, "arm": arm, "run": number, "model": MODEL, "claude_code": version,
                 "commit": commit.strip(), "minutes": round((time.monotonic() - started) / 60, 1),
-                **summary, "report_words": len(report.split()), "error": scrub(error)}
+                **summary, "report_words": len(report.split()), "error": scrub(error),
+                "stray_files": [scrub(path) for path in stray_files(lines, base)]}
         out.mkdir(parents=True, exist_ok=True)
         (out / "report.md").write_text(scrub(report), encoding="utf-8")
         (out / "reply.md").write_text(scrub(replies[-1] if replies else ""), encoding="utf-8")
