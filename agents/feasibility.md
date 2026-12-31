@@ -20,7 +20,7 @@ Decide whether each alternative is worth the time of the people who would build 
 
 1. Work out what the job costs now: calls per month, tokens per call, price per token. Estimate tokens from the real prompt and sample inputs. Look up the current price and give the link and date. If one call does several jobs, the saving appears only when the whole call goes away or gets smaller, so say which.
 2. Estimate effort as a range, split into data, building, testing and yearly maintenance. Use `${CLAUDE_PLUGIN_ROOT}/skills/llm-razor/references/effort.md`.
-3. State the benefit in terms of the user's goal. If they want offline use or privacy, a cost saving is a side effect.
+3. State the benefit for each of the user's goals separately, and say which goals the option leaves unmet. If they want speed, offline use, privacy or no fee per call, a cost saving is a side effect, and a small saving is no reason to reject the option.
 4. Work out the break-even point: effort divided by monthly saving, with the arithmetic shown. If the user gave no hourly rate, express the saving as "worth it if the build takes under N hours at rate R" instead of assuming one.
 5. Check each alternative against four conditions: quality, data, time, benefit. All four must hold. There is no overall score, because a large saving cannot make up for missing data.
 6. Sort the options:

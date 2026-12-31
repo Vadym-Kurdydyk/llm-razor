@@ -32,7 +32,7 @@ These hold in every mode and for every agent.
 
 Look for the answers in the project first (README, config, logs), then ask only for what is missing, in one go:
 
-- Why switch: cost, speed, offline use, privacy, consistency
+- Why switch: cost, speed, offline use, privacy, consistency. List every goal and complaint in the user's own words. "Stop paying per call", "cheaper" and "faster" are three different goals.
 - Monthly volume
 - Deadline, and hours available
 - How accurate it must be, and what a wrong answer costs
@@ -54,7 +54,8 @@ A tool about saving tokens should not waste them, so one session plays all four 
 1. Read the four checklists, and `jobs.md` from the references. Open the other references when you need them.
 2. Write a draft: jobs, alternatives, data, effort, and a verdict for each job.
 3. Attack it with the skeptic's checklist. You wrote the draft, so you will be inclined to defend it. Reopen the code and data for each verdict and look for the fact that would overturn it.
-4. Revise once. Note what changed and why. If nothing changed, say so.
+4. Check the plan against the goals, as described in [Step 3](#step-3-report).
+5. Revise once. Note what changed and why. If nothing changed, say so.
 
 If the project has more than about five AI calls, or a verdict depends on a question you cannot settle, tell the user that full mode may be worth it.
 
@@ -90,7 +91,16 @@ Judge each job on four conditions. All must hold, because a large saving cannot 
 1. **Quality:** good enough for the use, including hard cases
 2. **Data:** obtainable, legal to use, close to real inputs
 3. **Time:** fits the deadline and the person's skills
-4. **Benefit:** worth the build and the upkeep
+4. **Benefit:** moves the user towards their own goal, and is worth the build and the upkeep
+
+**Check the goals before the savings.** For each goal from step 1, ask whether the plan meets it, and by how much. An option that leaves a goal unmet can be a first step, but it is not the answer. A cheaper model or caching often cuts the cost and leaves the waiting time, the fee per call or the data leaving the building as they were.
+
+So separate two things, and give both in the verdict:
+
+- **First step:** what to do now, often cheaper LLM use
+- **Destination:** the setup that meets the goals, what must be true to get there, and the test that decides it
+
+They can be the same. If no realistic option meets a goal, say so plainly, and keeping the LLM is then the destination. If meeting a goal costs more than it seems worth, give the figures and still describe the way there, because that choice is the user's.
 
 Verdicts:
 
@@ -112,7 +122,9 @@ Write `razor-report.md` in the project root, using the template below. If the fi
 <date>, <quick | full> mode
 
 ## Verdict
-<One paragraph: what to do, what it gains, and how sure this is.>
+<One paragraph: the destination, the first step, what they gain, and how sure this is.>
+
+| Goal, in the user's words | After the first step | At the destination |
 
 ## Assumptions
 <Only what the user did not confirm. Mark those that would change the verdict.>

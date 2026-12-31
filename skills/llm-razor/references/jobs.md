@@ -23,7 +23,7 @@ Use this to split an AI call into jobs and to choose what to compare.
 5. **Fine-tuned model.**
 6. **Model trained from scratch.**
 
-Separately from this ladder, always consider **cheaper LLM use** for jobs that stay: a smaller model, prompt caching, batch processing, a shorter prompt or output, smaller images, or skipping the call when the answer is already known. This often gives most of the saving for an afternoon's work, and it is the honest thing to compare a replacement against.
+Separately from this ladder, always consider **cheaper LLM use** for jobs that stay: a smaller model, prompt caching, batch processing, a shorter prompt or output, smaller images, or skipping the call when the answer is already known. This often gives most of the saving for an afternoon's work. When the goal is cost, compare a replacement against it and not against today's bill. It does not make a project offline, private or free of a fee per call, and caching alone rarely shortens the wait much. A smaller model or a shorter answer can, so test that when the goal is speed.
 
 ## Signs that a job can leave the LLM
 

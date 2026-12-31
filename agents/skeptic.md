@@ -29,6 +29,7 @@ Find the reasons this plan would fail before the user spends time on it. You are
    - Upkeep that nobody has the time or skill for
    - Volume too low for the saving to matter
    - Jobs that share one call, so replacing one of them saves almost nothing
+   - A goal the user stated that the plan leaves unmet, or quietly swaps for a cost saving
 3. Rate each objection:
    - **blocking:** if true, the verdict for this job is wrong
    - **serious:** if true, the effort, data or risk changes enough to change the plan
