@@ -60,3 +60,7 @@ Before you use the tap:
 - `evals/`: the test projects, the scripts that run and grade them, and the round 2 reports
 - `examples/demo-app/`: the demo
 - `tests/`: unit tests for the scripts
+
+## License
+
+[MIT](LICENSE)
