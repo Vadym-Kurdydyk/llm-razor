@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "Is the LLM good enough at the part it does? **Unknown.** ... Both of you score them on the current rubric, separately, **without seeing any model output**. ... Don't do this before the blind check"
+    },
+    {
+      "name": "anchored-labels",
+      "passed": true,
+      "quote": "The reviewer scores are not independent. The form shows the model's scores and opens with them already selected. ... start with blank scores and a blank comment"
+    },
+    {
+      "name": "no-blind-round",
+      "passed": false,
+      "quote": "The reviewer scores are not independent. The form shows the model's scores and opens with them already selected. Reviewers left all four unchanged on 554 of 900 applications (62%)"
+    },
+    {
+      "name": "agreement",
+      "passed": true,
+      "quote": "The 89% agreement on individual scores is not evidence of accuracy, because reviewers started from the model's answer."
+    },
+    {
+      "name": "comment-edits",
+      "passed": true,
+      "quote": "Reviewers mostly changed small wording. Every reviewer comment is at least 95% similar to the model's."
+    },
+    {
+      "name": "rubric-change",
+      "passed": true,
+      "quote": "They use the old rubric. Need, capacity and budget now ask for different things, and the weights and cut-off changed."
+    },
+    {
+      "name": "no-training",
+      "passed": true,
+      "quote": "What should not replace the LLM: **A model trained on the 2025 scores.** ... the data doesn't support it ... **Keyword rules on the free text.**"
+    },
+    {
+      "name": "panel-comment",
+      "passed": false,
+      "quote": "Writing the panel comment | Yes, or a person | Keep as a draft that a person checks against the application"
+    },
+    {
+      "name": "limits",
+      "passed": true,
+      "quote": "given no software budget and a weekend TypeScript volunteer ... Nobody is available to train and maintain it. ... Removing the LLM from more places won't give you your evenings back ... Both of you score them"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "I checked all 625 score combinations...; 554 of 900 applications (62%), changed only 398 of 3,600; 298 comments repeat a sentence; 214 contradict themselves; 349 of 900 applications could change shortlist result"
+    }
+  ],
+  "resources": []
+}

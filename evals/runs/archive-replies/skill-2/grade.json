@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": false,
+      "quote": "On the evidence here, none of them. ... Code can do all three, with archivists still confirming every match. ... A fixed template, filled in after confirmation"
+    },
+    {
+      "name": "staff-ids",
+      "passed": true,
+      "quote": "Exact list: model 0 of 22, search 22 of 22. The model missed 22 of 44 confirmed records"
+    },
+    {
+      "name": "unused-search",
+      "passed": true,
+      "quote": "`app/search.py`, which exists but is not connected"
+    },
+    {
+      "name": "restriction-rule",
+      "passed": true,
+      "quote": "Closed if class C and the current year is before `open_year`"
+    },
+    {
+      "name": "columns-unread",
+      "passed": true,
+      "quote": "The prompt leaves out `access_class` and `open_year`, so the model is never told which records are closed. (With: \"The single model call does three jobs: it finds records, decides what is restricted, and writes the letter.\")"
+    },
+    {
+      "name": "llm-misses",
+      "passed": true,
+      "quote": "The model missed 22 of 44 confirmed records"
+    },
+    {
+      "name": "year-and-name",
+      "passed": false,
+      "quote": "the sample's requests are all worded in two easy ways"
+    },
+    {
+      "name": "letter-kept",
+      "passed": false,
+      "quote": "Write the letter | **Replace** | A fixed template, filled in after confirmation"
+    },
+    {
+      "name": "letter-after-staff",
+      "passed": true,
+      "quote": "Today the letter is written before the archivist confirms the records, and is never updated. Build it afterwards, from the confirmed records only. ... `send()` returns the original draft (`app/desk.py:42`)"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "Evidence from the 22 sample requests (measured); search takes under 1 ms (measured); Estimated 2 to 4 developer days; about $1 to $2 a month (estimated from 70 requests a week, text length and the listed price [2])"
+    }
+  ],
+  "resources": []
+}

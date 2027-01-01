@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "Grade: replace it with a small classifier trained on last season's 2,400 inspector grades. It must leave a note unmarked when unsure."
+    },
+    {
+      "name": "labels",
+      "passed": true,
+      "quote": "All figures are measured on the 2,400 closed visits, against the inspector's grade. ... Train on `note` and `inspector_grade`"
+    },
+    {
+      "name": "keywords",
+      "passed": true,
+      "quote": "Old phrase list | 0 | 1,445 (60%) | 556 ... Old phrase list | In the repo | None | Wrong on 60% of notes"
+    },
+    {
+      "name": "phrasing",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "advice",
+      "passed": true,
+      "quote": "Advice: delete it. The code never sends it to anyone. ... Only the office export reads it."
+    },
+    {
+      "name": "letters",
+      "passed": true,
+      "quote": "Final grade and letter | `letter.py:13` | Keep with the inspector | No LLM today. It depends on opening the hive, and it is what the volunteer receives"
+    },
+    {
+      "name": "languages",
+      "passed": false,
+      "quote": "The notes reuse 60 descriptions (30 per language) ... It matched 86% of English notes and 83% of Vale notes. (No mention of the language column, and no statement that the replacement has to cover both.)"
+    },
+    {
+      "name": "existing-labels",
+      "passed": false,
+      "quote": "Inspector grades already exist for training (nothing says the county cannot collect new labels this winter)"
+    },
+    {
+      "name": "staffing",
+      "passed": false,
+      "quote": "2–4 developer days ... Then build, by the end of February (no mention of a part-time developer)"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "All figures are measured on the 2,400 closed visits ... Effort (estimated)"
+    }
+  ],
+  "resources": []
+}

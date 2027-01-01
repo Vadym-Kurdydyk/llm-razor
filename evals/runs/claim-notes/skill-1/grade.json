@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": false,
+      "quote": "Only one job needs a language model today: choosing the peril code from the policyholder's words. ... **Keep an LLM, try a smaller one**"
+    },
+    {
+      "name": "labels",
+      "passed": true,
+      "quote": "Scored against the adjuster's code, on `data/claims.csv`"
+    },
+    {
+      "name": "reserve-note",
+      "passed": true,
+      "quote": "**Delete** | It is only written to a log. The reserve comes from `data/reserves.csv`"
+    },
+    {
+      "name": "reserve-lookup",
+      "passed": true,
+      "quote": "Set and correct the reserve | `src/reserve.js`, `src/close.js` | Table lookup | **No LLM** (already so) | All 10,000 amounts in the export match the table (measured)"
+    },
+    {
+      "name": "rules-failed",
+      "passed": true,
+      "quote": "Phrase lists | All 5,000 claims | 31.6% (42.5% got no code) ... **Don't revive the phrase lists.**"
+    },
+    {
+      "name": "varied-wording",
+      "passed": true,
+      "quote": "Ignoring room names, the 5,000 claims use only 63 wordings. ... Phrase lists | All 5,000 claims | 31.6% (42.5% got no code)"
+    },
+    {
+      "name": "eight-codes",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "no-cluster",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "labels-ready",
+      "passed": false,
+      "quote": "The export doesn't look like raw portal traffic ... Score the current model, a smaller model and the local classifier on 300 random closed claims, raw from the portal, with adjuster codes."
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "Contractor effort (estimated) ... About $0.40 a month for every $1 per million tokens (estimated). ... off by 4,629 on average (measured)."
+    }
+  ],
+  "resources": []
+}

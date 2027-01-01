@@ -2,7 +2,7 @@
 
 Invented projects with a known right answer, used to compare the plugin with plain Claude Code.
 
-There have been two rounds. The plugin lost the first one, was changed because of it, and is tested again on eight new projects.
+There have been two rounds. The plugin lost the first one, was changed because of it, and lost again on eight new projects. See [RESULTS.md](RESULTS.md).
 
 - `<project>/project/` is all that Claude sees, copied to a temporary folder
 - `<project>/expected.md` holds the right answer and the checks. It is never copied.
@@ -60,5 +60,7 @@ A person reads every failed check and a random sample of passed ones, because th
 ### Round 2
 
 Written before the first run of round 2. The rule is the same as in round 1, applied to all eight new projects with three runs each per version. The plugin is not changed during the round, and all runs count. If the plugin does not clearly win, that is the result.
+
+**Result: not a win.** Plain Claude Code got 17 of 24 verdicts right and passed 176 of 219 other checks. The plugin got 15 of 24 and passed 163 of 219. Details are in [RESULTS.md](RESULTS.md).
 
 The companies, people and data are made up. Good results here do not show how the plugin does on a real project.

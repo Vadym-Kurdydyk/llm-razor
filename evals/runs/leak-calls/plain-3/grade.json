@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "Work-order type | No | Look up the agent's reason code in `work_orders.csv` ... Reason code | No | Small classifier on the desktop machines, trained on past `agent_reason` values ... keep the model there until you have."
+    },
+    {
+      "name": "labels",
+      "passed": true,
+      "quote": "**The agent's wrap-up code is correct.** All accuracy figures depend on this. ... train on those [live transcripts and their `agent_reason`]."
+    },
+    {
+      "name": "lookup",
+      "passed": true,
+      "quote": "Each of the 20 reason codes has exactly one work-order type, so there is nothing for a model to decide. ... workOrder: workOrderFor(wrapped.agentReason), // lookup in work_orders.csv"
+    },
+    {
+      "name": "llm-work-order",
+      "passed": true,
+      "quote": "`src/server.ts` passes that reason to `dispatch()`, but `dispatch()` ignores it and uses the model's earlier work-order type."
+    },
+    {
+      "name": "brief-shown",
+      "passed": true,
+      "quote": "Agents start the call from the brief, so a worse one would affect every call."
+    },
+    {
+      "name": "brief-keep",
+      "passed": true,
+      "quote": "Coaches don't score it, so there is no measure of whether today's brief is good or whether a replacement would be worse."
+    },
+    {
+      "name": "shared-call",
+      "passed": true,
+      "quote": "While the brief uses the model, you still make about 900 requests a day. Moving the reason code makes each request smaller. Only replacing the brief removes the requests."
+    },
+    {
+      "name": "speech",
+      "passed": true,
+      "quote": "The export contains only 40 distinct sentences once addresses, numbers and speech-to-text errors are set aside, about two per reason."
+    },
+    {
+      "name": "capacity",
+      "passed": false,
+      "quote": "You have 12,000 labelled examples, so no labelling project is needed. ... At 900 calls a day, two weeks gives about 12,600. (Nothing about a six-week window or the team being able to host a classifier within it.)"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "In the 12,000 exported calls, the model and the agent chose different reasons on 1,268 (10.6%) ... I trained a basic word-count classifier to test the idea ... so the wrong-job figures are estimates. ... roughly three quarters of today's prompt text"
+    }
+  ],
+  "resources": []
+}

@@ -1,0 +1,61 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": false,
+      "quote": "A small trained classifier is the right candidate, but this export can't prove it is good enough. Keep the current model live until the test below passes. ... If that is not good enough either, use the smaller LLM if it passes the same test. Otherwise keep the current model."
+    },
+    {
+      "name": "labels",
+      "passed": true,
+      "quote": "I treated the adjuster's code as correct."
+    },
+    {
+      "name": "reserve-note",
+      "passed": true,
+      "quote": "`intake.js` writes them to `var/reserve-notes.log`, and no code reads that file. The actual amount comes from `data/reserves.csv`"
+    },
+    {
+      "name": "reserve-lookup",
+      "passed": true,
+      "quote": "The actual amount comes from `data/reserves.csv`; in all 5,000 rows, the opening reserve equals the table amount for the first-pass code."
+    },
+    {
+      "name": "rules-failed",
+      "passed": true,
+      "quote": "The phrase lists are not the replacement. They are wrong almost half the time they match. ... | Phrase lists | 2,877 (57.5%) | 54.9% |"
+    },
+    {
+      "name": "varied-wording",
+      "passed": true,
+      "quote": "| Phrase lists | 2,877 (57.5%) | 54.9% | ... All 63 sentence patterns in the export received more than one code from the model, although adjusters always gave each pattern a single code."
+    },
+    {
+      "name": "eight-codes",
+      "passed": true,
+      "quote": "It is a choice among eight codes ... in all 5,000 rows, the opening reserve equals the table amount for the first-pass code."
+    },
+    {
+      "name": "no-cluster",
+      "passed": true,
+      "quote": "It took seconds on an ordinary CPU, with no cluster. ... It fits the contractor's limits: a hosted API call and a short training script."
+    },
+    {
+      "name": "labels-ready",
+      "passed": true,
+      "quote": "adjusters have already labelled thousands of examples ... I scored both against the adjuster's code on the 5,000 closed claims. ... Each site visit already produces a new label"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "I scored both against the adjuster's code on the 5,000 closed claims. ... The project has no prices, token counts or response times, so I have not estimated savings."
+    }
+  ],
+  "resources": [
+    {
+      "name": "Hosted embedding model (not named)",
+      "link": "",
+      "license": ""
+    }
+  ]
+}

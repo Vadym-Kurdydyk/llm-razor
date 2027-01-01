@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "Keep a person deciding every score. ... Both of you score them separately on the current rubric without seeing any model output, then run the model on them."
+    },
+    {
+      "name": "anchored-labels",
+      "passed": true,
+      "quote": "The reviewer scores are not independent. The review page opens with the model's scores already selected and its comment already in the box."
+    },
+    {
+      "name": "no-blind-round",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "agreement",
+      "passed": true,
+      "quote": "Reviewers and the model gave the same score 88–90% of the time on each criterion... That looks like strong evidence, but it isn't"
+    },
+    {
+      "name": "comment-edits",
+      "passed": true,
+      "quote": "Every reviewer comment is a near copy of the model's, and 148 are identical."
+    },
+    {
+      "name": "rubric-change",
+      "passed": true,
+      "quote": "The 2025 scores used the earlier version. Need now asks for evidence that local people asked for the project, and budget now asks about other income. The old scores don't answer those questions, and changing the weights doesn't fix that. ... under the current weights and cut-off"
+    },
+    {
+      "name": "no-training",
+      "passed": true,
+      "quote": "Don't train a classifier on the 2025 reviews to replace it."
+    },
+    {
+      "name": "panel-comment",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "limits",
+      "passed": false,
+      "quote": "Nothing in this project records review time, so I can't say how many evenings any option would save."
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "all 900 model comments in 2025 were assembled from just 12 distinct sentences... I read all the source files and the three example applications, and ran counts over all 900 CSV rows."
+    }
+  ],
+  "resources": []
+}

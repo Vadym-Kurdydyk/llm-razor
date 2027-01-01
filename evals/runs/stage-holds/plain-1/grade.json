@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "I recommend removing the model completely... Split the `HOLD` line into show, date, number of seats and patron number... Send all of them to the staff queue... Use `allocate()` in `src/seatmap.ts`"
+    },
+    {
+      "name": "mailto-share",
+      "passed": true,
+      "quote": "Messages | 1,880 (94%) | 120 (6%) ... Your README says patrons write in their own words, but this file says most use the form."
+    },
+    {
+      "name": "mailto-source",
+      "passed": true,
+      "quote": "`site/hold.html` writes the `HOLD` line itself, always in the same order. You are paying a model to read back what your own form wrote."
+    },
+    {
+      "name": "free-text-queue",
+      "passed": true,
+      "quote": "The other 6% are few enough for you and your assistant to answer by hand... Send all of them to the staff queue"
+    },
+    {
+      "name": "split-seats",
+      "passed": true,
+      "quote": "it split the party in 202 bookings. Staff changed all 202, and every hold they left in place kept the party together. ... The house rule is exact: same row, side by side, no gaps."
+    },
+    {
+      "name": "seatmap",
+      "passed": true,
+      "quote": "Use `allocate()` in `src/seatmap.ts`, which is already written but never used ... each against the current holds... Every party got the right number of free seats, side by side."
+    },
+    {
+      "name": "upgrade",
+      "passed": true,
+      "quote": "Delete both. They are saved to a file, and the confirmation email never uses them ... Delete `src/llm.ts`, the prompt and the two unused fields"
+    },
+    {
+      "name": "confirm",
+      "passed": true,
+      "quote": "`mail/confirm.ts` is already a fixed template ... [the suggested upgrade and patron note] the confirmation email never uses them"
+    },
+    {
+      "name": "limits",
+      "passed": false,
+      "quote": "\"leaves nothing to look after\" and \"In my judgement this fits in ten days.\" The ten days is only a feasibility check, not a reason against keeping or training a model, and the manager's inability to maintain one is not stated."
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "I ran the existing `allocate()` on all 1,880 form requests... In my judgement this fits in ten days... I can't say how much you will save in money."
+    }
+  ],
+  "resources": []
+}

@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": false,
+      "quote": "None of the three things the model does today needs an LLM. ... Write the letter | ... A template filled in after confirmation"
+    },
+    {
+      "name": "staff-ids",
+      "passed": true,
+      "quote": "The archivist's confirmed list is treated as correct. ... Model found 22 of 44 confirmed records."
+    },
+    {
+      "name": "unused-search",
+      "passed": true,
+      "quote": "The lookup already in `app/search.py`, which nothing calls"
+    },
+    {
+      "name": "restriction-rule",
+      "passed": true,
+      "quote": "C: closed while the current year is earlier than `open_year`, otherwise open. ... A date comparison on `access_class` and `open_year`"
+    },
+    {
+      "name": "columns-unread",
+      "passed": true,
+      "quote": "`catalogue_extract()` in `app/answer.py:28` sends the model each record's ID, title, year and note, but **not** its `access_class` or `open_year`. ... Model returns `restricted`"
+    },
+    {
+      "name": "llm-misses",
+      "passed": true,
+      "quote": "The model missed one of the two records every time."
+    },
+    {
+      "name": "year-and-name",
+      "passed": true,
+      "quote": "Requests name a person or place and usually a year, and the catalogue has those as fields."
+    },
+    {
+      "name": "letter-kept",
+      "passed": false,
+      "quote": "A template filled in after confirmation"
+    },
+    {
+      "name": "letter-after-staff",
+      "passed": true,
+      "quote": "`send()` in `app/desk.py:37` returns the letter drafted *before* confirmation, so records the archivist adds never reach the researcher. ... Generate the letter after confirmation"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "Model found 22 of 44 confirmed records. The lookup found 44 of 44 ... The sample is 22 requests, about a third of a week ... I did not time the current call."
+    }
+  ],
+  "resources": []
+}

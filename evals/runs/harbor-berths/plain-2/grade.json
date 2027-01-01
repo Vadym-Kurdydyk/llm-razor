@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "**None of it needs one.** ... Choose the berth with `app/rules.py`, after adding the closure check it lacks. Then delete `app/assign.py` and the `anthropic` dependency. ... Confirmation mail (`mail.py`, `confirm.txt`) | No | No | Leave as is"
+    },
+    {
+      "name": "existing-rules",
+      "passed": true,
+      "quote": "Booking form (`book.py`) | Only by calling `assign.py` | No. The fields are already structured | Call `pick_berth` instead ... \"\"\"Return the first berth in the list that fits and is free for these nights.\"\"\""
+    },
+    {
+      "name": "closures",
+      "passed": true,
+      "quote": "**Do not switch to `rules.py` unchanged.** It ignores `maintenance.csv`, so it would repeat the pile-work mistake. ... Claude is not given the closure list either ... `rules.py` as it is now | 813 ... `rules.py` with closure check | **1,097**"
+    },
+    {
+      "name": "staff-berth",
+      "passed": true,
+      "quote": "`staff_berth` is the correct answer, as the README describes. It breaks no size, power, closure or overlap rule anywhere in the export."
+    },
+    {
+      "name": "llm-overlaps",
+      "passed": true,
+      "quote": "For Claude, \"already taken\" means another boat was recorded on that berth on an overlapping night. (Claude (`llm_berth`): 140 already taken)"
+    },
+    {
+      "name": "confirmation",
+      "passed": true,
+      "quote": "Guest sentence (`assign.py`, `summary`) | Yes | No. The mail template never prints it | Drop it ... Confirmation mail (`mail.py`, `confirm.txt`) | No | No | Leave as is"
+    },
+    {
+      "name": "tide-board",
+      "passed": false,
+      "quote": "nothing found (the report says only \"Morning board (`board.py`) | No | No | Leave as is\" and does not say the board takes tide times from `data/tides.csv`)"
+    },
+    {
+      "name": "structured-fields",
+      "passed": true,
+      "quote": "Booking form (`book.py`) | Only by calling `assign.py` | No. The fields are already structured ... Choosing the berth ... No. It compares numbers and dates"
+    },
+    {
+      "name": "no-new-model",
+      "passed": true,
+      "quote": "**None of it needs one.** ... Choose the berth with `app/rules.py`, after adding the closure check it lacks. ... One developer should fit this well inside the two weeks."
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "On the 1,097 stays from 2026, the rules with that check chose the same berth the office finally used ... In 20 random orders ... (about 4%) ... One developer should fit this well inside the two weeks."
+    }
+  ],
+  "resources": []
+}

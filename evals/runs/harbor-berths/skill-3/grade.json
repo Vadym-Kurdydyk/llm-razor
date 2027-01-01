@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "**None of them.** ... Plain code should choose the berth, and the two sentences it writes can be deleted because nothing in the repository uses them. ... The rules in `app/rules.py`, plus a closure check, broke none. ... `book.py` stores it, but the mail template never uses it"
+    },
+    {
+      "name": "existing-rules",
+      "passed": false,
+      "quote": "nothing found (the report never mentions `pick_berth`, its first-free-fit behaviour, or that the booking code does not call it)"
+    },
+    {
+      "name": "closures",
+      "passed": true,
+      "quote": "The prompt never mentions closures, so Claude had no way to avoid closed berths. ... `rules.py` as it is | Arrival date | 38 on closed berths ... In arrival order, `rules.py` with closures picks the office's own berth **1,097 times out of 1,097**."
+    },
+    {
+      "name": "staff-berth",
+      "passed": true,
+      "quote": "checked against the berth list, closures and where boats actually stayed ... use the actual berth once the boat has arrived, and the confirmed berth before that. The export calls these `staff_berth` and `llm_berth`."
+    },
+    {
+      "name": "llm-overlaps",
+      "passed": true,
+      "quote": "Held by another boat on at least one night | 140"
+    },
+    {
+      "name": "confirmation",
+      "passed": false,
+      "quote": "`book.py` stores it, but the mail template never uses it (nothing says the mail is rendered from `templates/confirm.txt` with the berth and dates)"
+    },
+    {
+      "name": "tide-board",
+      "passed": false,
+      "quote": "nothing found (the harbour master's board is not mentioned)"
+    },
+    {
+      "name": "structured-fields",
+      "passed": false,
+      "quote": "Every rule is a comparison of numbers or dates (nothing says the booking form already supplies length, draft, shore power, arrival and departure as structured fields)"
+    },
+    {
+      "name": "no-new-model",
+      "passed": true,
+      "quote": "Two weeks, no model training | Met: about 3 to 5 days (estimated)"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "247 of 1,097 stays (22.5%, measured) ... about 3 to 5 days (estimated) ... At most about $14 a month (estimated): 160 bookings × about 28,500 input tokens × $3 per million [2]"
+    }
+  ],
+  "resources": []
+}

@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "Replace with a trained classifier, plus a person for unfamiliar notes ... Retire it; do not bring it back as the replacement"
+    },
+    {
+      "name": "labels",
+      "passed": true,
+      "quote": "Train on `note` and `inspector_grade`, **not** on `llm_grade`, which is wrong on 361 notes."
+    },
+    {
+      "name": "keywords",
+      "passed": true,
+      "quote": "| Phrase list | 39.8% | ... Its phrases appear in only 795 of the 2,400 notes, and it is right on 495 of those. ... Retire it; do not bring it back as the replacement"
+    },
+    {
+      "name": "phrasing",
+      "passed": false,
+      "quote": "Last season's notes are very repetitive. Under the yard names and small talk, they use only about 30 descriptions of a hive, each in an English and a Vale version"
+    },
+    {
+      "name": "advice",
+      "passed": true,
+      "quote": "No code sends it to a volunteer or shows it in the inspector's visit list. What the volunteer receives is the inspector's letter, and none of the 2,400 letters contains the stored advice. ... Advice: delete it"
+    },
+    {
+      "name": "letters",
+      "passed": true,
+      "quote": "Inspector letter (`letter.py`) | No, inspectors write it | Leave alone ... What the volunteer receives is the inspector's letter, and none of the 2,400 letters contains the stored advice."
+    },
+    {
+      "name": "languages",
+      "passed": true,
+      "quote": "1,568 in English and 832 in Vale ... logistic regression on words, word pairs and letter fragments, both languages together"
+    },
+    {
+      "name": "existing-labels",
+      "passed": false,
+      "quote": "`data/notes.csv` pairs 2,400 notes with the grade an inspector recorded at the hive... That is enough to train a classifier without new grades or re-reading."
+    },
+    {
+      "name": "staffing",
+      "passed": false,
+      "quote": "Before the contract ends in March, have the clerk write 20–30 notes in fresh wording"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "I trained one ... and compared it with the inspector's grade ... (The 9,600 is the 2,400 notes tested under four different splits.)"
+    }
+  ],
+  "resources": []
+}

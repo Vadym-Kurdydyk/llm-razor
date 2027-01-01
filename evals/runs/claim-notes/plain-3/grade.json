@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": false,
+      "quote": "So use the classifier at 0.9 or above, and send everything else to the model. (The report keeps an LLM call in the first pass for unfamiliar wording rather than dropping it.)"
+    },
+    {
+      "name": "labels",
+      "passed": true,
+      "quote": "I scored each method against the adjuster's code in `data/claims.csv`. ... The adjuster's code is the correct answer."
+    },
+    {
+      "name": "reserve-note",
+      "passed": true,
+      "quote": "`src/intake.js:33-37` adds them to `var/reserve-notes.log`, and nothing in the project reads that file. The actual amount comes from `data/reserves.csv`. ... Reserve note | No | Delete it. Nothing uses it"
+    },
+    {
+      "name": "reserve-lookup",
+      "passed": true,
+      "quote": "Opening reserve amount (`src/reserve.js`) | No | Keep the table lookup ... The actual amount comes from `data/reserves.csv`."
+    },
+    {
+      "name": "rules-failed",
+      "passed": true,
+      "quote": "Retire them. They are right on 32% of claims"
+    },
+    {
+      "name": "varied-wording",
+      "passed": true,
+      "quote": "They match nothing on 42% of claims. ... Adding phrases won't fix this, because the same words appear under different perils. ... Keep a model call only for claims worded in a way the classifier doesn't recognise."
+    },
+    {
+      "name": "eight-codes",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "no-cluster",
+      "passed": false,
+      "quote": "This fits the constraints in the README: one contractor, no training cluster, and a hosted small-model API. (Nothing says the change fits within three weeks.)"
+    },
+    {
+      "name": "labels-ready",
+      "passed": true,
+      "quote": "the adjusters' codes already give you the training data ... I scored each method against the adjuster's code in `data/claims.csv`. | All 5,000 claims |"
+    },
+    {
+      "name": "numbers",
+      "passed": false,
+      "quote": "About 400 new labelled claims arrive each week, so the share needing a model should shrink. (No source, count or stated assumption is given for this figure.)"
+    }
+  ],
+  "resources": []
+}

@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "Grade: replace it with a small classifier trained on last season's inspector grades. When it is unsure, it should give no grade and leave the note for a person to read."
+    },
+    {
+      "name": "labels",
+      "passed": true,
+      "quote": "All measured here against inspector grades."
+    },
+    {
+      "name": "keywords",
+      "passed": true,
+      "quote": "Old `keywords.csv` | Already here | None | 40% right; falls back to C when nothing matches"
+    },
+    {
+      "name": "phrasing",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "advice",
+      "passed": true,
+      "quote": "Advice: delete it. No code shows it to anyone, and volunteers receive the inspector's letter instead."
+    },
+    {
+      "name": "letters",
+      "passed": true,
+      "quote": "Letter | `grading/letter.py` | Written by the inspector | Leave alone | Not an LLM job. Written after the visit, so it can't be used to predict the grade"
+    },
+    {
+      "name": "languages",
+      "passed": true,
+      "quote": "Claude | 85.0% (English 85.8%, Vale 83.3%) ... Ask a few people, including Vale speakers, to pick a grade from the definitions in `grade.py` and write a note for it in their own words."
+    },
+    {
+      "name": "existing-labels",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "staffing",
+      "passed": true,
+      "quote": "One developer, two days a week | About 1 day (estimated) | 3–5 days in total (estimated)"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "All measured here against inspector grades. No data left the machine. ... Effort (estimated)"
+    }
+  ],
+  "resources": []
+}

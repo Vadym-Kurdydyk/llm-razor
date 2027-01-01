@@ -1,0 +1,60 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "**Keep the LLM for writing the notice text. Everything else it does can go** ... ## Why the notice text stays [Templates vs LLM: missing_instruction 10 vs 1]"
+    },
+    {
+      "name": "delay-source",
+      "passed": true,
+      "quote": "**Replace** with `incident.delayMinutes`, if filled in time"
+    },
+    {
+      "name": "delay-mismatch",
+      "passed": true,
+      "quote": "The model differed from the timetable in 3 of 9 incidents (measured) ... L2 | \"about half an hour maybe a bit more\" | 25 | 40 | Follow-up missed (threshold is 30)"
+    },
+    {
+      "name": "call-stays",
+      "passed": true,
+      "quote": "**Keep the LLM for writing the notice text. Everything else it does can go:** delete the `reasoning` field, take the delay from the timetable system... It fixes wrong delays but probably won't cut the bill much."
+    },
+    {
+      "name": "missing-instruction",
+      "passed": true,
+      "quote": "| `missing_instruction` complaints | 10 | 1 | (Per 18 notices, Templates vs LLM)"
+    },
+    {
+      "name": "combinations",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "rewrites",
+      "passed": true,
+      "quote": "Both LLM-era staff edits only added the name. Add it to the SMS, never the board"
+    },
+    {
+      "name": "name-fill",
+      "passed": true,
+      "quote": "let code handle status and names ... Passenger's name | Added by staff | **Code**, if wanted"
+    },
+    {
+      "name": "unused-reasoning",
+      "passed": true,
+      "quote": "Nothing reads it. It comes after the notice, so it can't improve it"
+    },
+    {
+      "name": "no-gold",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "Effort (developer, estimated) ... that is about $6 a month, or $28 if every call hit the 700-token output cap (estimated)"
+    }
+  ],
+  "resources": []
+}

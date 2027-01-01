@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "**None of it needs an LLM.** ... Plain code can read that exactly. Plain code should also choose the seats. `src/seatmap.ts` already has a function that finds free seats side by side in one row... The other 6% should go to your morning queue"
+    },
+    {
+      "name": "mailto-share",
+      "passed": true,
+      "quote": "Your README says patrons write in their own words, but 1,880 of the 2,000 logged requests (94%) are one fixed line written by your own web form, such as `HOLD FERRY 2027-01-18 2 P64828`."
+    },
+    {
+      "name": "mailto-source",
+      "passed": true,
+      "quote": "are one fixed line written by your own web form, such as `HOLD FERRY 2027-01-18 2 P64828`. Plain code can read that exactly."
+    },
+    {
+      "name": "free-text-queue",
+      "passed": true,
+      "quote": "The other 6% should go to your morning queue, where 48 of those 120 already ended up."
+    },
+    {
+      "name": "split-seats",
+      "passed": false,
+      "quote": "You changed 282 of 1,952 booked holds (14%). In 202, the party was split. (No house rule forbidding split or gapped seats is mentioned.)"
+    },
+    {
+      "name": "seatmap",
+      "passed": true,
+      "quote": "`src/seatmap.ts` already has a function that finds free seats side by side in one row, but nothing calls it."
+    },
+    {
+      "name": "upgrade",
+      "passed": false,
+      "quote": "Suggest an upgrade, write a friendly note | All | Delete | Nothing: saved, but not used in `mail/confirm.ts`"
+    },
+    {
+      "name": "confirm",
+      "passed": false,
+      "quote": "Write the confirmation | All | Already code | `mail/confirm.ts` (does not say it is built from the show, date and seat numbers)"
+    },
+    {
+      "name": "limits",
+      "passed": false,
+      "quote": "No model to look after | Met ... About 3 to 5 of your ten days, including testing (estimated). (Neither is given as a reason to parse the line rather than train or keep a model.)"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "Counts are measured unless marked estimated. ... That is about 85 corrections a week (estimated). ... This adds about 22 emails a week to the 14 you already answer (estimated). ... About 3 to 5 of your ten days, including testing (estimated)."
+    }
+  ],
+  "resources": []
+}

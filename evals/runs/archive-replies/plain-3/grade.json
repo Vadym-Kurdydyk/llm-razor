@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": false,
+      "quote": "**None of the current steps needs one.** ... Write the letter | No | A template filled in after the archivist confirms"
+    },
+    {
+      "name": "staff-ids",
+      "passed": true,
+      "quote": "The model found 22 of the 44 confirmed records. `search.py` found all 44, with no extras."
+    },
+    {
+      "name": "unused-search",
+      "passed": true,
+      "quote": "`search.py` is not used by the desk yet."
+    },
+    {
+      "name": "restriction-rule",
+      "passed": true,
+      "quote": "Decide what is restricted | No, and it should not have one | A rule on `access_class` and `open_year` ... `return year < int(row[\"open_year\"])`"
+    },
+    {
+      "name": "columns-unread",
+      "passed": true,
+      "quote": "`catalogue_extract` sends the id, title, year and note, but not `access_class` or `open_year`. The model is asked for a `restricted` flag it has no data to set."
+    },
+    {
+      "name": "llm-misses",
+      "passed": true,
+      "quote": "The model returned exactly one record for every request, and the archivist confirmed two every time."
+    },
+    {
+      "name": "year-and-name",
+      "passed": false,
+      "quote": "It has 22 requests in two fixed wordings, each naming a catalogue subject exactly (nothing says requests usually contain a year)"
+    },
+    {
+      "name": "letter-kept",
+      "passed": false,
+      "quote": "Write the letter | No | A template filled in after the archivist confirms"
+    },
+    {
+      "name": "letter-after-staff",
+      "passed": true,
+      "quote": "`desk.py` drafts the letter before the archivist confirms, and `send()` returns that old draft. Records the archivist adds never reach it. **Changing the model would not fix this; the order of the steps has to change.**"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "The model found 22 of the 44 confirmed records. ... against about 70 real requests a week."
+    }
+  ],
+  "resources": []
+}

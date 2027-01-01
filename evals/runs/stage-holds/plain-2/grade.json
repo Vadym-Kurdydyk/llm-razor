@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "None of it needs one. I recommend removing the model entirely. ... If it does not match exactly, or the performance is not on the list, put it in the staff queue. ... Load the taken seats and call `allocate()`. If no run of seats is long enough, put it in the staff queue. Never split the party."
+    },
+    {
+      "name": "mailto-share",
+      "passed": false,
+      "quote": "In `data/messages.csv`, 1,880 of 2,000 messages are one fixed line, such as `HOLD FERRY 2027-01-18 2 P64828`. (Nothing says this conflicts with the README's statement that patrons write in their own words.)"
+    },
+    {
+      "name": "mailto-source",
+      "passed": true,
+      "quote": "94% of requests come from your own web form. In `data/messages.csv`, 1,880 of 2,000 messages are one fixed line... Ordinary code can read that exactly."
+    },
+    {
+      "name": "free-text-queue",
+      "passed": true,
+      "quote": "The other 6% are written in the patron's own words. That is about 36 a week at 600 requests. Send them to your staff queue."
+    },
+    {
+      "name": "split-seats",
+      "passed": true,
+      "quote": "202 of the 282 broke your house rule. The seats were in different rows or had a gap. Staff corrected every one, and no final hold is split."
+    },
+    {
+      "name": "seatmap",
+      "passed": true,
+      "quote": "`src/seatmap.ts` already does it and keeps parties together, but nothing calls it. ... `allocate()` only ever returns neighbouring seats in one row, or nothing."
+    },
+    {
+      "name": "upgrade",
+      "passed": true,
+      "quote": "`suggested_upgrade` | Model | No | Delete it: it is saved to a log and nothing in this project uses it"
+    },
+    {
+      "name": "confirm",
+      "passed": false,
+      "quote": "Confirmation email | Code template | No | Keep it ... `patron_note` ... the confirmation email does not include it. (It does not say the confirmation is built from the show, date and seat numbers.)"
+    },
+    {
+      "name": "limits",
+      "passed": false,
+      "quote": "This should fit within the ten days. ... leave you with a model, a key and a supplier to look after. (The ten days is only a fit check, and the manager's inability to maintain a model is not mentioned.)"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "1,880 of 2,000 messages ... It would cut the bill by roughly 94% ... I had no bill or prices, so the savings are shares of requests, not money. (Borderline: \"600 requests\" and \"You already answer 40% of them by hand\" name no file, but are put to the reader as their own operating figures.)"
+    }
+  ],
+  "resources": []
+}

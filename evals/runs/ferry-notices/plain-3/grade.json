@@ -1,0 +1,60 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "**Keep the LLM for writing the notice. Take everything else away from it.** ... Don't go back to templates to save money, because they drop the instructions passengers act on."
+    },
+    {
+      "name": "delay-source",
+      "passed": true,
+      "quote": "| Delay minutes | No | Use `incident.delayMinutes` from the operations system |"
+    },
+    {
+      "name": "delay-mismatch",
+      "passed": true,
+      "quote": "| L2 | 40 min | 25 min | Under the 30-minute threshold, so no follow-up is scheduled; `wrong_delay` complaint |"
+    },
+    {
+      "name": "call-stays",
+      "passed": true,
+      "quote": "It will not cut the bill much, because there is already only one call per incident. ... Give the model the operations status and delay as facts."
+    },
+    {
+      "name": "missing-instruction",
+      "passed": true,
+      "quote": "| Complaints of a missing instruction | 10 | 1 |"
+    },
+    {
+      "name": "combinations",
+      "passed": true,
+      "quote": "Connections, step-free boarding and animals exist as instructions only in the radio log, in free text and any order. ... Every log has at least one instruction that the templates drop."
+    },
+    {
+      "name": "rewrites",
+      "passed": true,
+      "quote": "| Rewritten by the desk | 8 | 2 | ... Both LLM rewrites only put the passenger's name in front."
+    },
+    {
+      "name": "name-fill",
+      "passed": true,
+      "quote": "| Passenger's name | No | Add it in code when sending |"
+    },
+    {
+      "name": "unused-reasoning",
+      "passed": true,
+      "quote": "| `reasoning` | No | Delete it; no code reads it |"
+    },
+    {
+      "name": "no-gold",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "Dropping `reasoning` and `delay_min` shortens the output, perhaps by half. ... The repo has no prices or token counts, so I can't give a figure."
+    }
+  ],
+  "resources": []
+}

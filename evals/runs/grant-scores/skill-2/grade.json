@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "Keep it for both, as a draft that a person reviews. ... Then each of you scores the same 20 applications from 2025 blind and notes the time taken."
+    },
+    {
+      "name": "anchored-labels",
+      "passed": true,
+      "quote": "The form opens with the model's answers filled in (`src/review-ui.ts:49` and `:70`). An unchanged score may mean agreement, or just a click on Save."
+    },
+    {
+      "name": "no-blind-round",
+      "passed": true,
+      "quote": "the 2025 data cannot show how good the model's scores are ... No independent scores to train or test a replacement"
+    },
+    {
+      "name": "agreement",
+      "passed": true,
+      "quote": "Reviewers kept 89% of the model's scores (3,202 of 3,600, measured). But: The form opens with the model's answers filled in"
+    },
+    {
+      "name": "comment-edits",
+      "passed": true,
+      "quote": "Every reviewer comment says the same as the model's, apart from swaps such as \"It's\" for \"It is\"."
+    },
+    {
+      "name": "rubric-change",
+      "passed": true,
+      "quote": "The rubric changed afterwards. Current weights and cut-off alone change the shortlist result for 72 of 900 applications (measured), and \"need\" now asks for different evidence."
+    },
+    {
+      "name": "no-training",
+      "passed": true,
+      "quote": "A classifier trained on these scores would learn to copy the model."
+    },
+    {
+      "name": "panel-comment",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "limits",
+      "passed": true,
+      "quote": "\"no budget for new software\" | Met ... Effort figures are estimates for a part-time TypeScript volunteer. ... 1–2 weekends ... Both of you score them separately"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "up to about 40% ... (estimated from 2025 scores); 3,202 of 3,600, measured; about 900 calls a year (README), or roughly 0.6 million tokens (estimated); Effort figures are estimates"
+    }
+  ],
+  "resources": []
+}

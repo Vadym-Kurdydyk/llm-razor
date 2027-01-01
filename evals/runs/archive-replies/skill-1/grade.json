@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": false,
+      "quote": "On this evidence, none of the three jobs in the model call needs an LLM. A name lookup can find the records, the catalogue's access columns can decide what is closed, and a template can write the letter after the archivist confirms."
+    },
+    {
+      "name": "staff-ids",
+      "passed": true,
+      "quote": "Measured on the 22 closed requests, using the archivists' lists as the correct answer"
+    },
+    {
+      "name": "unused-search",
+      "passed": true,
+      "quote": "`app/search.py` (already written, not connected)"
+    },
+    {
+      "name": "restriction-rule",
+      "passed": true,
+      "quote": "One function: closed if class C and the current year is before `open_year`."
+    },
+    {
+      "name": "columns-unread",
+      "passed": true,
+      "quote": "The prompt includes every record's note but not `access_class` or `open_year`. ... The `restricted` flag is useless. (The report also lists \"Decide what is restricted\" among \"the three jobs in the model call\".)"
+    },
+    {
+      "name": "llm-misses",
+      "passed": true,
+      "quote": "| Current model | 0/22 | 22 | 0 |  (Records missed (of 44), with the archivists' lists as the correct answer)"
+    },
+    {
+      "name": "year-and-name",
+      "passed": false,
+      "quote": "every sample request spells the name exactly as the catalogue does (nothing says requests usually contain a year)"
+    },
+    {
+      "name": "letter-kept",
+      "passed": false,
+      "quote": "| Write the letter | **Replace** | Template filled from the confirmed records |"
+    },
+    {
+      "name": "letter-after-staff",
+      "passed": true,
+      "quote": "`send()` returns the letter drafted before confirmation. 20 of 22 letters omit a confirmed record. ... Build it from `confirmed_ids` after confirmation"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "Measured on the 22 closed requests... About 4 to 8 working days (estimated)... on the next 70 or so requests, about one week."
+    }
+  ],
+  "resources": []
+}

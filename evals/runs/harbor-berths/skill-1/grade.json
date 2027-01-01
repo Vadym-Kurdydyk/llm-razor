@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "**No part of this project needs an LLM.** The only Claude call is in `app/assign.py`... Remove the call. / Fix `pick_berth`: skip berths closed on any night of the stay / Confirmation email | `app/mail.py` | Already plain code | Fills in a template"
+    },
+    {
+      "name": "existing-rules",
+      "passed": true,
+      "quote": "`app/rules.py` already does most of the work, but **don't just swap it in**. / Fix `pick_berth`: skip berths closed on any night of the stay, and try the smallest suitable berth first."
+    },
+    {
+      "name": "closures",
+      "passed": true,
+      "quote": "Claude was never shown the closure list / It ignores closures / No (today's code) | 38 [given a closed berth] / The second row [closures checked] matches the office's berth in all 1,097 stays."
+    },
+    {
+      "name": "staff-berth",
+      "passed": true,
+      "quote": "Problem with the assigned berth | Claude | Office's final berth ... use `staff_berth` once it exists."
+    },
+    {
+      "name": "llm-overlaps",
+      "passed": true,
+      "quote": "Overlaps the berth another boat actually used | 140 | 0"
+    },
+    {
+      "name": "confirmation",
+      "passed": true,
+      "quote": "Write `summary` | `app/assign.py` | **Delete** | The email template doesn't use it / Confirmation email | `app/mail.py` | Already plain code | Fills in a template"
+    },
+    {
+      "name": "tide-board",
+      "passed": true,
+      "quote": "Morning board | `app/board.py` | Already plain code | Reads tides, stays and closures from files / Write `tide_note` ... Not used either"
+    },
+    {
+      "name": "structured-fields",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "no-new-model",
+      "passed": true,
+      "quote": "`app/rules.py` already does most of the work... Fixing this should fit in the two weeks. / About 4–7 working days, including tests (estimated). No training or new data."
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "I checked all 1,097 stays in `data/stays.csv` (measured). / About $10–14 a month (estimated) ... $3 per million [2] / About 4–7 working days, including tests (estimated)."
+    }
+  ],
+  "resources": []
+}

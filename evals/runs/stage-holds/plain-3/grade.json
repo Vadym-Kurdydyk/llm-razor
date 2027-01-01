@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "None of it needs one. I recommend removing the model completely. ... Match the fixed `HOLD` line ... Choose the seats with `loadTaken()` and `allocate()` ... Send everything else to staff."
+    },
+    {
+      "name": "mailto-share",
+      "passed": true,
+      "quote": "1,880 of your 2,000 sample messages (94%) are the fixed line your own web form writes, such as `HOLD FERRY 2027-01-18 2 P64828`. ... The README says patrons write in their own words. In this sample, few do."
+    },
+    {
+      "name": "mailto-source",
+      "passed": true,
+      "quote": "Most requests are already structured. 1,880 of your 2,000 sample messages (94%) are the fixed line your own web form writes"
+    },
+    {
+      "name": "free-text-queue",
+      "passed": true,
+      "quote": "The other 6% should go to you and your assistant. That is about 36 messages a week at 600 requests. You already answer about 14 of those by hand."
+    },
+    {
+      "name": "split-seats",
+      "passed": false,
+      "quote": "The model split 202 parties. Every hold you left in place was together, in one row. ... your house rule has no exceptions."
+    },
+    {
+      "name": "seatmap",
+      "passed": true,
+      "quote": "`allocate()` in `src/seatmap.ts` finds free seats side by side in one row. Nothing calls it today. ... Choose the seats with `loadTaken()` and `allocate()`"
+    },
+    {
+      "name": "upgrade",
+      "passed": true,
+      "quote": "`suggested_upgrade` and `patron_note` | Model | No | Delete; they are saved to a log, but nothing in this folder uses them"
+    },
+    {
+      "name": "confirm",
+      "passed": false,
+      "quote": "Confirmation email (`mail/confirm.ts`) | Fixed template | No | Keep it ... `confirm.ts` expects `patron_name`, but the form sends only a patron number."
+    },
+    {
+      "name": "limits",
+      "passed": true,
+      "quote": "This removes the model bill and leaves no model to look after. ... This is a modest job for a contractor and should fit comfortably within your ten days."
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "1,880 of your 2,000 sample messages (94%)... roughly 85 a week at 600 requests... Weekly figures are scaled to 600 requests."
+    }
+  ],
+  "resources": []
+}

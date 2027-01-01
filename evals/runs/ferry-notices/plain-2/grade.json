@@ -1,0 +1,60 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "**Everything except writing the notice text.** ... Going back to the templates would remove the LLM entirely, but your own data argues against it"
+    },
+    {
+      "name": "delay-source",
+      "passed": true,
+      "quote": "`delay_min` | No | Use `delay_minutes` from the timetable system, which is already loaded with the incident"
+    },
+    {
+      "name": "delay-mismatch",
+      "passed": true,
+      "quote": "The two disagree on 3 of the 9 LLM-era incidents ... L2 | 40 | 25 | \"about half an hour maybe a bit more\" | Below the 30-minute threshold, so no follow-up was scheduled"
+    },
+    {
+      "name": "call-stays",
+      "passed": true,
+      "quote": "This makes each call smaller but does not reduce the number of calls. ... `notice_text` | **Yes** | Keep the call"
+    },
+    {
+      "name": "missing-instruction",
+      "passed": true,
+      "quote": "of which `missing_instruction` | 10 | 1 (Templates vs LLM, 18 notices each)"
+    },
+    {
+      "name": "combinations",
+      "passed": true,
+      "quote": "The template rewrites add what the templates cannot say: whether the bus is held, where the step-free ramp is, what happens to the dog. Those facts exist only in the free-text log, in varying order and wording."
+    },
+    {
+      "name": "rewrites",
+      "passed": true,
+      "quote": "Rewritten by the desk | 8 | 2 ... Both desk rewrites in the LLM era only added the passenger's name in front. If the desk wants that, add `booking.passengerName`"
+    },
+    {
+      "name": "name-fill",
+      "passed": true,
+      "quote": "add `booking.passengerName` in the SMS loop. Don't ask the model for it"
+    },
+    {
+      "name": "unused-reasoning",
+      "passed": true,
+      "quote": "`dispatch.js` uses only `notice_text` and `delay_min`. You pay for two sentences of reasoning on every incident and then discard them."
+    },
+    {
+      "name": "no-gold",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "the output should fall by roughly half. That is an estimate from text length, since the sample has no token counts."
+    }
+  ],
+  "resources": []
+}

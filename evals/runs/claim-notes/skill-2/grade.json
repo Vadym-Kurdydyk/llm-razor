@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": false,
+      "quote": "Keep a model for the peril code, but test a smaller hosted one. The phrase lists are far worse, and a small local classifier fails on wording it hasn't seen."
+    },
+    {
+      "name": "labels",
+      "passed": true,
+      "quote": "The correct answer is the adjuster's code."
+    },
+    {
+      "name": "reserve-note",
+      "passed": true,
+      "quote": "Delete the reserve note. The model writes one or two sentences about the reserve. `src/intake.js:34-37` logs them and nothing in this project reads them. The reserve itself comes from `data/reserves.csv`."
+    },
+    {
+      "name": "reserve-lookup",
+      "passed": true,
+      "quote": "The reserve itself comes from `data/reserves.csv`. ... Set the opening reserve | `src/reserve.js` | No, already a table lookup"
+    },
+    {
+      "name": "rules-failed",
+      "passed": true,
+      "quote": "Phrase lists, no match counted as wrong | 5,000 | 31.6% ... The phrase lists are far worse"
+    },
+    {
+      "name": "varied-wording",
+      "passed": true,
+      "quote": "Phrase lists, only where a phrase matched | 2,877 ... People write in their own words, so new wording is the fairer test."
+    },
+    {
+      "name": "eight-codes",
+      "passed": true,
+      "quote": "Choose one of eight peril codes | `src/triage.js` | Yes, for now | Keep; test a smaller model ... Set the opening reserve | `src/reserve.js` | No, already a table lookup"
+    },
+    {
+      "name": "no-cluster",
+      "passed": true,
+      "quote": "Plan for the three weeks. Times are estimates for the contractor. ... It trains in under two seconds on an ordinary computer."
+    },
+    {
+      "name": "labels-ready",
+      "passed": true,
+      "quote": "Based on the code and the 5,000 closed claims in `data/claims.csv`. ... The correct answer is the adjuster's code. ... Reset the reserve after the visit"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "Times are estimates for the contractor. ... there are about 1,730 calls a month (estimated). ... In the export, 613 claims (12.3%) opened with the wrong code"
+    }
+  ],
+  "resources": []
+}

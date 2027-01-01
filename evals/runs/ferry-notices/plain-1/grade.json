@@ -1,0 +1,60 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "Keep the LLM for one job: turning the radio log into the notice text. ... Going back to templates would remove the whole bill, but the sample argues against it"
+    },
+    {
+      "name": "delay-source",
+      "passed": true,
+      "quote": "Use the timetable system's `delay_minutes`, already loaded as `incident.delayMinutes`"
+    },
+    {
+      "name": "delay-mismatch",
+      "passed": true,
+      "quote": "The model's delay differs from the recorded one in 3 of the 9 LLM-era incidents ... L2 | 40 | 25 | Below the 30-minute threshold, so no follow-up is scheduled"
+    },
+    {
+      "name": "call-stays",
+      "passed": true,
+      "quote": "Notice text (`notice_text`) | Yes | Keep one call per incident ... Dropping these two fields trims the bill; it does not transform it."
+    },
+    {
+      "name": "missing-instruction",
+      "passed": true,
+      "quote": "Sent | 18 | 18 ... `missing_instruction` complaints | 10 | 1"
+    },
+    {
+      "name": "combinations",
+      "passed": true,
+      "quote": "Template rewrites added real content: held buses, missed trains, ramp locations, animals. ... Every log in the sample has at least one specific the templates cannot carry."
+    },
+    {
+      "name": "rewrites",
+      "passed": true,
+      "quote": "Rewritten by the desk | 8 | 2 ... Both LLM-era rewrites only put the passenger's name in front. ... Passenger's name at the start | No | If you want it, add it in code"
+    },
+    {
+      "name": "name-fill",
+      "passed": true,
+      "quote": "Passenger's name at the start | No | If you want it, add it in code"
+    },
+    {
+      "name": "unused-reasoning",
+      "passed": true,
+      "quote": "`dispatch.js` uses only `notice_text` and `delay_min`."
+    },
+    {
+      "name": "no-gold",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "I estimate it is around a third of the visible output. ... From text lengths, I estimate 200 input and 130 output tokens per call, or roughly 0.15M input and 0.1M output tokens a month."
+    }
+  ],
+  "resources": []
+}

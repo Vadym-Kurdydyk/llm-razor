@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "Scoring and the comment should stay with the LLM, as drafts that a person checks. ... ## Next step: the blind test ... Both of you score all 60 separately on the current rubric, without seeing the model's scores or each other's."
+    },
+    {
+      "name": "anchored-labels",
+      "passed": true,
+      "quote": "The reviewer scores aren't independent. The form opens with the model's scores selected and its comment filled in (`src/review-ui.ts:36`)."
+    },
+    {
+      "name": "no-blind-round",
+      "passed": true,
+      "quote": "The reviewer scores aren't independent. The form opens with the model's scores selected... (and) there is no reliable data to train or test a replacement"
+    },
+    {
+      "name": "agreement",
+      "passed": true,
+      "quote": "Reviewers left 3,202 of 3,600 scores (89%) unchanged. The model may be good, or people may accept what is already there."
+    },
+    {
+      "name": "comment-edits",
+      "passed": true,
+      "quote": "Reviewers changed only wording (\"It is\" to \"It's\"), never the substance."
+    },
+    {
+      "name": "rubric-change",
+      "passed": true,
+      "quote": "They use the old rubric. Weights, cut-off and the meaning of need, impact, capacity and budget have since changed."
+    },
+    {
+      "name": "no-training",
+      "passed": true,
+      "quote": "## Why the 2025 reviews can't train or test a replacement"
+    },
+    {
+      "name": "panel-comment",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "limits",
+      "passed": true,
+      "quote": "| \"No budget for new software\" | Met | Met | ... Both of you score all 60 separately ... | Work for the volunteer | Effort (estimate) | ... 1 weekend"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "Numbers are measured from this folder unless marked as estimates."
+    }
+  ],
+  "resources": []
+}

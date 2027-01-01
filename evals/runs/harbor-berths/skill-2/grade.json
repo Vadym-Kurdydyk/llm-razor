@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "**No part of this project needs an LLM. Remove the Claude call.** ... **`app/assign.py`: replace the call** with `pick_berth(booking, occupied)` ... Confirmation email | `app/mail.py` | Already plain code | Fills a template"
+    },
+    {
+      "name": "existing-rules",
+      "passed": true,
+      "quote": "Choosing the berth is a rule check that `app/rules.py` already does, apart from closures. ... replace the call with `pick_berth(booking, occupied)`"
+    },
+    {
+      "name": "closures",
+      "passed": false,
+      "quote": "\"The closure errors have a clear cause: the prompt never mentions closures.\" The report does not say that `staff_berth` differs from `pick_berth`'s choice when that berth was closed."
+    },
+    {
+      "name": "staff-berth",
+      "passed": true,
+      "quote": "It chose the berth the office finally used for **1,097 of 1,097 stays**. ... The office's recorded berths are correct."
+    },
+    {
+      "name": "llm-overlaps",
+      "passed": true,
+      "quote": "| Another boat was on it | 140 | 22 |"
+    },
+    {
+      "name": "confirmation",
+      "passed": true,
+      "quote": "Guest summary | `app/assign.py:19` | **Delete** | `templates/confirm.txt` has no place for it ... Confirmation email | `app/mail.py` | Already plain code | Fills a template"
+    },
+    {
+      "name": "tide-board",
+      "passed": false,
+      "quote": "\"Morning board | `app/board.py` | Already plain code | Reads the CSV files\". The report does not say the board takes tide times from `data/tides.csv`."
+    },
+    {
+      "name": "structured-fields",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "no-new-model",
+      "passed": true,
+      "quote": "| Two weeks, no model training | Met: about 2 to 4 developer days (estimated from a few small file edits plus the live storage, which I could not see) |"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "\"(all measured)\"; \"about 2 to 4 developer days (estimated ...)\"; \"At most about $10 to $15 a month (estimated) ... at $3 per million [2]\"; \"retired on Anthropic's own API on 30 November 2026 [1]\""
+    }
+  ],
+  "resources": []
+}

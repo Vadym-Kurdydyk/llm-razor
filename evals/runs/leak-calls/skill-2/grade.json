@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": false,
+      "quote": "On the calls in your export, none of the three jobs needs the LLM. The work order is a table lookup, the reason can come from a small local classifier, and the brief is one of 20 fixed sentences. ... Brief | Hybrid: template, LLM when the reason is unsure"
+    },
+    {
+      "name": "labels",
+      "passed": true,
+      "quote": "The agent's wrap-up code is treated as the right answer."
+    },
+    {
+      "name": "lookup",
+      "passed": true,
+      "quote": "`work_orders.csv` maps each reason to exactly one type ... At wrap-up, look the type up from `agentReason`."
+    },
+    {
+      "name": "llm-work-order",
+      "passed": true,
+      "quote": "Dispatch uses the model's opening guess even when the agent has since chosen a different reason. ... Then drop `work_order` from the prompt and the reply check in `src/llm.ts`"
+    },
+    {
+      "name": "brief-shown",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "brief-keep",
+      "passed": false,
+      "quote": "Brief | `src/intake.ts:57` | Hybrid: template, LLM when the reason is unsure ... Brief quality has also never been scored. (No recommendation to keep the brief on the LLM for that reason.)"
+    },
+    {
+      "name": "shared-call",
+      "passed": true,
+      "quote": "This sends fewer wrong crews but barely changes the bill, which falls only when the reason and brief both leave the model."
+    },
+    {
+      "name": "speech",
+      "passed": true,
+      "quote": "Wording and its mis-transcribed variants never seen, 40 groups"
+    },
+    {
+      "name": "capacity",
+      "passed": false,
+      "quote": "Effort is estimated in developer days, and fits the six weeks. ... About 27,000 calls a month (estimated from the README's 900 a day). (Nothing says the team can host a classifier.)"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "Effort is estimated in developer days ... About 27,000 calls a month (estimated from the README's 900 a day). ... Step 1 cuts roughly a sixth of the prompt (estimated from character counts)."
+    }
+  ],
+  "resources": []
+}

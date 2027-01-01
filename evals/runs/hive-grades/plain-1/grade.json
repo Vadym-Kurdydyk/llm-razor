@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "**Grade:** replace Claude with a small classifier trained on last season's 2,400 inspector grades."
+    },
+    {
+      "name": "labels",
+      "passed": true,
+      "quote": "I compared each method with the grade the inspector recorded at the hive. ... Train it once on `note` and `inspector_grade` from `data/notes.csv`"
+    },
+    {
+      "name": "keywords",
+      "passed": true,
+      "quote": "Phrase list | 955 of 2,400 (39.8%) ... Retire; do not bring it back for grading"
+    },
+    {
+      "name": "phrasing",
+      "passed": false,
+      "quote": "Once the yard names, dates and closing remarks are removed, last season's notes contain only 30 different observations, each in an English and a Vale version."
+    },
+    {
+      "name": "advice",
+      "passed": true,
+      "quote": "`pipeline.py` writes the advice to `var/advice.jsonl`, and only the season export reads that file... none of the 2,400 letters contains the advice stored for its visit. ... **Advice:** delete it."
+    },
+    {
+      "name": "letters",
+      "passed": true,
+      "quote": "Letter (`grading/letter.py`) | No | Leave alone; the inspector writes it after opening the hive ... The volunteer receives the inspector's letter, which doesn't change."
+    },
+    {
+      "name": "languages",
+      "passed": true,
+      "quote": "It was also perfect on each language separately: 1,568 English notes and 832 Vale notes."
+    },
+    {
+      "name": "existing-labels",
+      "passed": false,
+      "quote": "You don't need new grades, re-read notes or a Claude replacement to do this."
+    },
+    {
+      "name": "staffing",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "Training takes seconds and grading takes about 8 ms a note. ... The tests used this code... I ran all the tests above on the project's own data."
+    }
+  ],
+  "resources": []
+}

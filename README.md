@@ -2,7 +2,7 @@
 
 Find the parts of your AI app that don't need an LLM, and prove it.
 
-> **Status:** in development. Nothing here has been evaluated yet, and there is no release to install.
+> **Status:** in development, with no release to install. In two rounds of tests on invented projects, the plugin did **not** beat plain Claude Code asked the same question. See the [results](evals/RESULTS.md).
 
 llm-razor is a Claude Code plugin. It reads a project that uses a large language model, splits each AI call into the smaller jobs it is really doing, and checks each job separately:
 

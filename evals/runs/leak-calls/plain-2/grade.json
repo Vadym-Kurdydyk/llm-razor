@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": false,
+      "quote": "**Probably none of it needs one.** ... | Brief | One fixed sentence pair per reason, plus the address | ... After coaches compare the two on live calls |"
+    },
+    {
+      "name": "labels",
+      "passed": true,
+      "quote": "Train on `agent_reason`, not `llm_reason`, which would teach the classifier the model's mistakes."
+    },
+    {
+      "name": "lookup",
+      "passed": true,
+      "quote": "`data/work_orders.csv` maps each of the 20 reasons to exactly one work-order type. Once the reason is known, there is nothing left to predict."
+    },
+    {
+      "name": "llm-work-order",
+      "passed": true,
+      "quote": "But `src/server.ts:50` ignores that choice and sends the type the model guessed when the call opened."
+    },
+    {
+      "name": "brief-shown",
+      "passed": true,
+      "quote": "agents start the call from this brief"
+    },
+    {
+      "name": "brief-keep",
+      "passed": true,
+      "quote": "**Why not switch today:** agents start the call from this brief, and nobody has ever scored it."
+    },
+    {
+      "name": "shared-call",
+      "passed": true,
+      "quote": "While the model still writes the brief, you still pay for one request per call."
+    },
+    {
+      "name": "speech",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "capacity",
+      "passed": false,
+      "quote": "You already have the labels: 12,000 calls with the agent's final code. ... It took well under 1 ms per call in plain Python, so the desktop machines should cope easily. (Nothing says the team can host a classifier within six weeks, and 900 calls a day is not given as a reason for feasibility.)"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "I trained a basic word-and-word-pair classifier on the first 9,600 calls and tested it on the last 2,400 ... Roughly 75–80% less input ... The input shrinks because the reason and work-order lists make up 1,552 of those characters. ... I have no gateway prices, so I can't give a figure in money."
+    }
+  ],
+  "resources": []
+}

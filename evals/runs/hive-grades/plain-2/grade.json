@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "Grade A–E | No | Train a small text classifier on last season's inspector grades. Send notes with unfamiliar wording to a person. ... Old phrase list ... Retire it. Don't bring it back as the replacement. ... Remove Claude"
+    },
+    {
+      "name": "labels",
+      "passed": true,
+      "quote": "use `inspector_grade` only. Claude's grades would teach the model Claude's 15% error. ... The inspector's grade is treated as correct."
+    },
+    {
+      "name": "keywords",
+      "passed": true,
+      "quote": "Old phrase list | 2,400 | 39.8% ... it finds a phrase in only 795 of 2,400 notes and defaults to C for the rest. Even when it finds one, it is right 62% of the time. ... Don't bring it back as the replacement."
+    },
+    {
+      "name": "phrasing",
+      "passed": false,
+      "quote": "all 2,400 notes come down to **30 descriptions of a hive**, each in an English and a Vale version. ... The README says volunteers write in their own words, so this much repetition is surprising."
+    },
+    {
+      "name": "advice",
+      "passed": true,
+      "quote": "`pipeline.py` writes the advice to `var/advice.jsonl`, and `export.py` copies it into `notes.csv`. Nothing else uses it. ... it appears in none of the 2,400 letters. ... Delete it."
+    },
+    {
+      "name": "letters",
+      "passed": true,
+      "quote": "`letter.py` stores what the inspector typed. The grade in all 2,400 letters matches the grade recorded at the hive. ... it already works without an LLM."
+    },
+    {
+      "name": "languages",
+      "passed": true,
+      "quote": "each in an English and a Vale version ... Train one model for both languages. ... compare suggested grades with inspector grades, separately for English and Vale."
+    },
+    {
+      "name": "existing-labels",
+      "passed": true,
+      "quote": "`data/notes.csv` pairs 2,400 notes with the grade an inspector recorded after opening the hive. That is enough to train on, with no new grading ... It is the only training data, no more can be collected before April"
+    },
+    {
+      "name": "staffing",
+      "passed": true,
+      "quote": "Another LLM, hosted or local: it is one more thing for a part-time developer to run, and the data doesn't show a need for it. ... Run it beside Claude on any notes that arrive before the contract ends in March ... Once the April round starts"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "I tested a plain word-and-letter-pattern classifier (softmax regression) against the inspector's grade ... I ran it on a copy: the file went from 2,401 lines to 1"
+    }
+  ],
+  "resources": []
+}

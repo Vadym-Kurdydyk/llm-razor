@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "Grade: replace it with a small local classifier that leaves the grade blank when unsure. ... Phrase-list grade | Retire ... Keep Claude | – | Ruled out by the contract"
+    },
+    {
+      "name": "labels",
+      "passed": true,
+      "quote": "All measured on `data/notes.csv`, against the inspector's grade. ... 2,400 inspector grades already exist to learn from"
+    },
+    {
+      "name": "keywords",
+      "passed": true,
+      "quote": "Phrase-list grade | `grading/keywords.py` | Retire | No LLM, but right on only 40%"
+    },
+    {
+      "name": "phrasing",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "advice",
+      "passed": true,
+      "quote": "Write advice | Delete | Stored in `advice.jsonl`, read only by the export. ... Inspector's letter | Already written by a person, with no LLM involved"
+    },
+    {
+      "name": "letters",
+      "passed": true,
+      "quote": "Inspector's letter | `grading/letter.py` | Leave alone | Already written by a person, with no LLM involved"
+    },
+    {
+      "name": "languages",
+      "passed": true,
+      "quote": "100% in both languages ... most in English and a Vale version ... Test blanks, both languages and the export"
+    },
+    {
+      "name": "existing-labels",
+      "passed": true,
+      "quote": "No new grades or re-reading | Yes | Yes, uses last season's inspector grades ... Every note in the file also has an inspector's grade"
+    },
+    {
+      "name": "staffing",
+      "passed": true,
+      "quote": "One developer, two days a week | Yes, hours | Yes, about 3–5 days (estimated) ... leaving about 16 developer days before permit-site work."
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "All measured on `data/notes.csv` ... Effort (estimated) ... 2,400 notes produced just 15 different texts (measured)"
+    }
+  ],
+  "resources": []
+}

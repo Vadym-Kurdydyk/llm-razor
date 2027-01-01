@@ -1,0 +1,60 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "Keep the LLM for writing the notice. ... Don't go back to the templates: in your sample they drew three times as many complaints."
+    },
+    {
+      "name": "delay-source",
+      "passed": true,
+      "quote": "Delay | Use `incident.delayMinutes` and `incident.status`"
+    },
+    {
+      "name": "delay-mismatch",
+      "passed": true,
+      "quote": "L2 | 25 | 40 | Under the 30-minute limit, so no follow-up was scheduled"
+    },
+    {
+      "name": "call-stays",
+      "passed": true,
+      "quote": "Keep the LLM for writing the notice. The other two things you ask it for, the delay in minutes and the reasoning, don't need it. ... Keep the LLM, and give it the recorded delay when known"
+    },
+    {
+      "name": "missing-instruction",
+      "passed": true,
+      "quote": "Complaints about a missing instruction | 10 | 1 (Templates vs LLM, 18 notices per period)"
+    },
+    {
+      "name": "combinations",
+      "passed": true,
+      "quote": "Free-text input, read by passengers, and every sampled log held details the templates drop ... none of the 18 was simple enough."
+    },
+    {
+      "name": "rewrites",
+      "passed": false,
+      "quote": "Notices staff rewrote | 8, all adding missing facts | 2, both only adding the passenger's name (nothing says the name is already on the booking)"
+    },
+    {
+      "name": "name-fill",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "unused-reasoning",
+      "passed": true,
+      "quote": "Explain the wording (`reasoning`) | `notify.js:9` | Create | **Delete** | No code reads it"
+    },
+    {
+      "name": "no-gold",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "Removing both might cut the cost per call by about 40% (estimated). ... All measured, on 9 incidents and 18 notices per period. ... Price used (sourced, input / output per million tokens) ... Effort (estimated)"
+    }
+  ],
+  "resources": []
+}

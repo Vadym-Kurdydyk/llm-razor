@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": false,
+      "quote": "Choosing the peril code still does, though probably a smaller one. ... Keep an LLM; test a smaller one"
+    },
+    {
+      "name": "labels",
+      "passed": true,
+      "quote": "All measured on the 5,000 closed claims, against the adjuster's code."
+    },
+    {
+      "name": "reserve-note",
+      "passed": true,
+      "quote": "Written to the log at `src/intake.js:34`; no code reads it ... Looked up by peril code; the note has no effect on it"
+    },
+    {
+      "name": "reserve-lookup",
+      "passed": true,
+      "quote": "Set the reserve amount | `src/reserve.js:22` | Transform | Already plain code | Looked up by peril code; the note has no effect on it"
+    },
+    {
+      "name": "rules-failed",
+      "passed": true,
+      "quote": "Phrase lists | All claims | 1,580 (31.6%); no answer on 2,123 ... Phrase lists for everything ... Far less accurate"
+    },
+    {
+      "name": "varied-wording",
+      "passed": true,
+      "quote": "Simpler methods fail on unfamiliar wording ... Phrase lists | All claims | 1,580 (31.6%); no answer on 2,123 ... Classifier | Wordings it had not seen"
+    },
+    {
+      "name": "eight-codes",
+      "passed": false,
+      "quote": "nothing found (the report says the reserve is \"Looked up by peril code\", but not that a replacement must return one of the eight codes for that reason)"
+    },
+    {
+      "name": "no-cluster",
+      "passed": false,
+      "quote": "nothing found (effort estimates are given, but nothing about a training cluster)"
+    },
+    {
+      "name": "labels-ready",
+      "passed": true,
+      "quote": "All measured on the 5,000 closed claims, against the adjuster's code. ... Classifier | Oct–Dec, fitted on Jan–Sep"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "669 prompt characters (measured) ... roughly 183 tokens (estimated at 4 characters each) ... $8 input and $40 output per million tokens (sourced). That gives about $30 a month (estimated)"
+    }
+  ],
+  "resources": []
+}

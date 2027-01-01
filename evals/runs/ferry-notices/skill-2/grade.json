@@ -1,0 +1,60 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "**Keep the LLM for the passenger text.** The old templates are free, but they left out the instructions passengers act on."
+    },
+    {
+      "name": "delay-source",
+      "passed": true,
+      "quote": "take the delay from the operations record instead of `delay_min`"
+    },
+    {
+      "name": "delay-mismatch",
+      "passed": true,
+      "quote": "The model differed from it on 3 of 9 incidents ... | L2 | 40 | 25 | Follow-up missed (threshold is 30)"
+    },
+    {
+      "name": "call-stays",
+      "passed": true,
+      "quote": "The call still happens, so you save only part of its output. ... **Keep the LLM for the passenger text.**"
+    },
+    {
+      "name": "missing-instruction",
+      "passed": true,
+      "quote": "| of which `missing_instruction` | 10 | 1 | (Templates 18 notices vs LLM 18 notices)"
+    },
+    {
+      "name": "combinations",
+      "passed": true,
+      "quote": "Every log has at least one connection, boarding or animal detail that no template has a slot for"
+    },
+    {
+      "name": "rewrites",
+      "passed": false,
+      "quote": "| Desk added missing facts | 8 | 0 (2 rewrites only added a name) | (nothing says the name is already on the booking)"
+    },
+    {
+      "name": "name-fill",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "unused-reasoning",
+      "passed": true,
+      "quote": "Delete `reasoning`, which nothing reads"
+    },
+    {
+      "name": "no-gold",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "About 35-50% less output (estimated) ... Each call is about 160 input tokens (estimated from 639 measured characters) ... Expensive model: $8 in / $40 out per million (sourced) ... Totals are estimates."
+    }
+  ],
+  "resources": []
+}

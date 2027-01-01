@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": false,
+      "quote": "Two can leave the model now: the work-order type is a table lookup, and the brief is a fixed sentence with an address in it. The third, picking the reason code, suits a small classifier, but the export can't prove it."
+    },
+    {
+      "name": "labels",
+      "passed": true,
+      "quote": "Measured on the 12,000 calls, taking the agent's wrap-up code as correct."
+    },
+    {
+      "name": "lookup",
+      "passed": true,
+      "quote": "Each reason has exactly one type in `work_orders.csv` ... Looking the type up from the agent's code would correct up to 1,268 jobs in this export."
+    },
+    {
+      "name": "llm-work-order",
+      "passed": true,
+      "quote": "`dispatch.ts` ignores that code and uses the model's earlier type."
+    },
+    {
+      "name": "brief-shown",
+      "passed": true,
+      "quote": "| Brief | `intake.ts:38`, shown at `desktop.ts:39` |"
+    },
+    {
+      "name": "brief-keep",
+      "passed": false,
+      "quote": "| Brief | ... | **Replace now** | All 12,000 briefs use one of 20 sentences, one per reason code |"
+    },
+    {
+      "name": "shared-call",
+      "passed": false,
+      "quote": "Two can leave the model now: the work-order type is a table lookup, and the brief is a fixed sentence with an address in it."
+    },
+    {
+      "name": "speech",
+      "passed": true,
+      "quote": "without addresses and numbers, the export has 62 wordings, about 40 after merging speech-to-text slips."
+    },
+    {
+      "name": "capacity",
+      "passed": true,
+      "quote": "Labels exist ... 900 a day × 30 ... This fits in six weeks. The classifier can ship as a JSON file of weights scored in TypeScript."
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "Measured on the 12,000 calls... Effort is estimated for two backend developers... About 27,000 model calls a month (estimated: 900 a day × 30)... about 16% (measured, in characters)... roughly 85% (estimated from field lengths)."
+    }
+  ],
+  "resources": []
+}

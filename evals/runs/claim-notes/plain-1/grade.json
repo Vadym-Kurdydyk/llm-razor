@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": false,
+      "quote": "Test a small hosted model that returns only the code ... I don't recommend a word-count classifier on this evidence"
+    },
+    {
+      "name": "labels",
+      "passed": true,
+      "quote": "I treated the adjuster's code as correct"
+    },
+    {
+      "name": "reserve-note",
+      "passed": true,
+      "quote": "The note only goes to `var/reserve-notes.log`, and nothing in this project reads that file. ... Write `reserve_note` | Same model call | No | Delete it"
+    },
+    {
+      "name": "reserve-lookup",
+      "passed": true,
+      "quote": "The model writes one or two sentences about the reserve amount, but the amount comes from `data/reserves.csv`."
+    },
+    {
+      "name": "rules-failed",
+      "passed": true,
+      "quote": "Phrase lists, all claims | 1,580 of 5,000 (31.6%) ... Don't go back to the phrase lists."
+    },
+    {
+      "name": "varied-wording",
+      "passed": true,
+      "quote": "They match nothing on 2,123 claims. ... there are 63 sentence patterns, and each always has the same adjuster code."
+    },
+    {
+      "name": "eight-codes",
+      "passed": true,
+      "quote": "reading the policyholder's text and choosing one of eight peril codes ... Set the opening reserve | `src/reserve.js`, table lookup"
+    },
+    {
+      "name": "no-cluster",
+      "passed": true,
+      "quote": "Neither needs a training cluster. ... ## Plan for the three weeks"
+    },
+    {
+      "name": "labels-ready",
+      "passed": false,
+      "quote": "The export doesn't look like the text the README describes, so don't choose a model on it alone. ... Export the original portal text for recent closed claims, in their natural mix, with adjuster codes."
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "I compared each method with the adjuster's code on the 5,000 closed claims. ... I estimate roughly 200 input tokens and under 100 output tokens per call"
+    }
+  ],
+  "resources": []
+}

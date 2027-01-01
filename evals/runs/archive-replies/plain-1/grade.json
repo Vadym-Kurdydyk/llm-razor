@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": false,
+      "quote": "**None of the four jobs the model does now needs it.** Record matching, the restricted flag and the letter can all be plain Python, and the visiting instructions are fixed text. Remove the model call from the normal path."
+    },
+    {
+      "name": "staff-ids",
+      "passed": true,
+      "quote": "**The archivist's confirmed list is the correct answer.**"
+    },
+    {
+      "name": "unused-search",
+      "passed": true,
+      "quote": "The model returned one record of two every time, which is why archivists keep adding records. `search.py` already finds both, but nothing calls it."
+    },
+    {
+      "name": "restriction-rule",
+      "passed": true,
+      "quote": "| Deciding what is closed | Model | No, and it should never decide this | A rule on `access_class` and `open_year` | ... if row[\"access_class\"] == \"C\" and row[\"open_year\"].isdigit(): return year < int(row[\"open_year\"])"
+    },
+    {
+      "name": "columns-unread",
+      "passed": true,
+      "quote": "`catalogue_extract()` in `app/answer.py` sends the model every record's `note`, including closed ones, but leaves out `access_class` and `open_year`. The model is handed the closed text without being told it is closed."
+    },
+    {
+      "name": "llm-misses",
+      "passed": true,
+      "quote": "The model returned one record of two every time, which is why archivists keep adding records."
+    },
+    {
+      "name": "year-and-name",
+      "passed": false,
+      "quote": "The sample is easy, though: all 22 requests use one of two phrasings and spell the full name correctly."
+    },
+    {
+      "name": "letter-kept",
+      "passed": false,
+      "quote": "| Writing the letter | Model | No | A template filled in after confirmation |"
+    },
+    {
+      "name": "letter-after-staff",
+      "passed": true,
+      "quote": "`send()` in `app/desk.py` returns the letter drafted before confirmation and ignores `confirmed_ids`. Records an archivist adds therefore never reach the letter, and a wrong record they remove would stay in it. **This bug would remain even with a perfect model.** The letter has to be built after confirmation."
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "The figures below come from running the existing `app/search.py` and a draft letter template against `data/requests.csv` (22 closed requests). I made no model calls; the model's results are the ones stored in that file."
+    }
+  ],
+  "resources": []
+}

@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "**None of it needs one.** ... Use `pick_berth` from `app/rules.py`, with closures added ... | Confirmation mail (`app/mail.py`) | No | No | Leave as it is |"
+    },
+    {
+      "name": "existing-rules",
+      "passed": true,
+      "quote": "The rules are mostly written already, in `app/rules.py`. They need the closure list added. ... Connected as it stands, it would have put 38 stays on closed berths. ... \"\"\"Return the first berth in the list that fits and is free for these nights.\"\"\""
+    },
+    {
+      "name": "closures",
+      "passed": true,
+      "quote": "The prompt never mentions `data/maintenance.csv`. **`app/rules.py` has the same gap.** Connected as it stands, it would have put 38 stays on closed berths."
+    },
+    {
+      "name": "staff-berth",
+      "passed": true,
+      "quote": "`staff_berth` is the right answer to compare against, as the README describes."
+    },
+    {
+      "name": "llm-overlaps",
+      "passed": true,
+      "quote": "| Berth overlaps another boat's recorded office berth | 140 | 0 |"
+    },
+    {
+      "name": "confirmation",
+      "passed": false,
+      "quote": "Delete. `templates/confirm.txt` never prints it (the report does not say the mail is rendered with the berth and the dates)"
+    },
+    {
+      "name": "tide-board",
+      "passed": true,
+      "quote": "Morning board (`app/board.py`) ... Leave as it is. It reads the tide and closure tables directly ... It is never printed either, and the prompt contains no tide data"
+    },
+    {
+      "name": "structured-fields",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "no-new-model",
+      "passed": true,
+      "quote": "This suits the developer you have: it is ordinary Python, with no model to train or run."
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "I replayed all 1,097 stays from the 2026 season. ... Claude's berth matched for 850 (77%). ... In 20 random booking orders, 37 to 47 of the 1,097 stays found no berth, or about 6 a month."
+    }
+  ],
+  "resources": []
+}

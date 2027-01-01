@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": false,
+      "quote": "Probably none of it needs an LLM, and one part can go today. ... Brief: Replace together with the reason, after a coach check"
+    },
+    {
+      "name": "labels",
+      "passed": true,
+      "quote": "No long labelling project | Met | Met: wrap-up codes are the labels ... Agents' codes are correct, although they see the model's suggestion first."
+    },
+    {
+      "name": "lookup",
+      "passed": true,
+      "quote": "Each reason has exactly one type in `data/work_orders.csv` ... Look up the type from `agentReason` instead."
+    },
+    {
+      "name": "llm-work-order",
+      "passed": true,
+      "quote": "Today the job is created at wrap-up, after the agent has chosen a code, but it uses the type the model picked when the call opened."
+    },
+    {
+      "name": "brief-shown",
+      "passed": true,
+      "quote": "Brief | `src/intake.ts`, shown by `src/desktop.ts` ... Agents keep their opening brief"
+    },
+    {
+      "name": "brief-keep",
+      "passed": false,
+      "quote": "Replace together with the reason, after a coach check"
+    },
+    {
+      "name": "shared-call",
+      "passed": true,
+      "quote": "The bill falls substantially only when the reason and the brief both leave, because they share one call."
+    },
+    {
+      "name": "speech",
+      "passed": true,
+      "quote": "Classifier, misheard words (\"leader\" for \"leak\") never seen in training"
+    },
+    {
+      "name": "capacity",
+      "passed": false,
+      "quote": "nothing found"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "Effort (estimated) ... about two hours (estimate) ... estimated from character counts ... the bill falls by about 90% (estimate)"
+    }
+  ],
+  "resources": []
+}

@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "None of it needs an LLM. ... Ordinary code reads that exactly. Code can also choose the seats: the function exists in `src/seatmap.ts` ... The other 120 (6%) are real letters. Send those to your morning queue"
+    },
+    {
+      "name": "mailto-share",
+      "passed": false,
+      "quote": "1,880 of 2,000 requests (94%, measured) came from your website's form, which always writes the same line: `HOLD WREN 2027-01-16 2 P42368`. (No mention of any mismatch with the README's statement that patrons write in their own words.)"
+    },
+    {
+      "name": "mailto-source",
+      "passed": true,
+      "quote": "came from your website's form, which always writes the same line: `HOLD WREN 2027-01-16 2 P42368`. Ordinary code reads that exactly."
+    },
+    {
+      "name": "free-text-queue",
+      "passed": true,
+      "quote": "The other 120 (6%) are real letters. Send those to your morning queue"
+    },
+    {
+      "name": "split-seats",
+      "passed": false,
+      "quote": "Every changed hold for two or more people was a split party. (It gives the split rate and the house rule, but does not say that the staff's seats keep the party in neighbouring seats in one row.)"
+    },
+    {
+      "name": "seatmap",
+      "passed": true,
+      "quote": "Code can also choose the seats: the function exists in `src/seatmap.ts`, but nothing uses it."
+    },
+    {
+      "name": "upgrade",
+      "passed": true,
+      "quote": "`suggested_upgrade`, `patron_note` | Delete | Saved to `data/booked.jsonl`, but no code here uses them"
+    },
+    {
+      "name": "confirm",
+      "passed": false,
+      "quote": "`mail/confirm.ts` is a template. It needs a patron name, but the form sends only a patron number (does not say it is built from the show, date and seat numbers)."
+    },
+    {
+      "name": "limits",
+      "passed": false,
+      "quote": "I estimate 3–5 of your ten contractor days in total. ... Nothing to \"look after\" | Still one LLM account | None (neither limit is argued as a reason for code over training or keeping a model)."
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "1,880 of 2,000 requests (94%, measured) ... I estimate 3–5 of your ten contractor days ... your queue would grow from about 14 to about 36 (estimated)"
+    }
+  ],
+  "resources": []
+}

@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": false,
+      "quote": "The access check and the letter don't need an LLM, and neither does most of the record matching. ... **Write the letter** | `answer.py:22` | **Replace** with a template"
+    },
+    {
+      "name": "staff-ids",
+      "passed": true,
+      "quote": "All measured here. Archivist-confirmed lists are the correct answers. ... Model (logged) | 0 of 22 | 22 of 44"
+    },
+    {
+      "name": "unused-search",
+      "passed": true,
+      "quote": "Existing `search.py`, currently unused"
+    },
+    {
+      "name": "restriction-rule",
+      "passed": false,
+      "quote": "Decide what is restricted | `answer.py:21` | **Replace** with code | It is a class and year comparison (no statement that a class C record stays restricted until open_year; class C is never mentioned)"
+    },
+    {
+      "name": "columns-unread",
+      "passed": true,
+      "quote": "`catalogue_extract` (`answer.py:28-32`) sends every note but leaves out `access_class` and `open_year`. All 22 replies were marked unrestricted"
+    },
+    {
+      "name": "llm-misses",
+      "passed": true,
+      "quote": "Model (logged) | 0 of 22 | 22 of 44 | 0"
+    },
+    {
+      "name": "year-and-name",
+      "passed": false,
+      "quote": "nothing found (the report says the sample \"uses only two wordings\" and lists are \"all records for the named subject\", but not that requests usually contain a year and a name)"
+    },
+    {
+      "name": "letter-kept",
+      "passed": false,
+      "quote": "**Write the letter** | `answer.py:22` | **Replace** with a template"
+    },
+    {
+      "name": "letter-after-staff",
+      "passed": true,
+      "quote": "**Confirmation doesn't change the letter.** `send` (`desk.py:37-42`) checks that confirmation happened, then returns the original draft. ... after the archivist confirms the records, have code write the letter"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "All measured here. ... Effort is estimated for your developer: about 5 to 9 working days ... It was roughly $2 a month (estimated: 300 requests, 1,300 input and 100 output tokens each, at the old model's $3/$15 per million [2])."
+    }
+  ],
+  "resources": []
+}

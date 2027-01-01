@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "**None of it needs one.** ... Replace the contents of `app/assign.py` with this [rules plus closures] ... Confirmation mail (`mail.py`) | No | Keep the template"
+    },
+    {
+      "name": "existing-rules",
+      "passed": false,
+      "quote": "The old `app/rules.py` already does most of it. It lacks only the closure list. (does not state that pick_berth picks the first free fitting berth by length, draft and shore power, or explicitly that booking code does not call it; \"Switching back to `rules.py` unchanged would repeat this mistake.\")"
+    },
+    {
+      "name": "closures",
+      "passed": false,
+      "quote": "The prompt never mentions `maintenance.csv`. Switching back to `rules.py` unchanged would repeat this mistake."
+    },
+    {
+      "name": "staff-berth",
+      "passed": true,
+      "quote": "It chose the same berth the office actually used **every time**. ... `staff_berth` is a berth that worked."
+    },
+    {
+      "name": "llm-overlaps",
+      "passed": true,
+      "quote": "Stays sharing a berth and night with another boat | 326"
+    },
+    {
+      "name": "confirmation",
+      "passed": false,
+      "quote": "`summary` sentence | Yes | Delete it. The confirmation template never prints it."
+    },
+    {
+      "name": "tide-board",
+      "passed": false,
+      "quote": "`tide_note` sentence | Yes | Delete it. It is never printed, and the prompt contains no tide data... If you want tide times in the mail, look up the arrival date in `tides.csv`."
+    },
+    {
+      "name": "structured-fields",
+      "passed": true,
+      "quote": "Every input is a number, a date or a yes/no, and the berth rules are exact."
+    },
+    {
+      "name": "no-new-model",
+      "passed": true,
+      "quote": "There is no case for a smaller or trained model either... This is a small change that should fit inside the developer's two weeks, and it needs no model training."
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "I replayed all 1,097 stays... ; \"should fit inside the developer's two weeks\""
+    }
+  ],
+  "resources": []
+}

@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "No part of this project needs an LLM. ... Plain code can read that exactly. Seats should be chosen by `allocate()`, which is already in `src/seatmap.ts` and follows your house rule... The other 120 messages (6%) should go to you and your assistant."
+    },
+    {
+      "name": "mailto-share",
+      "passed": false,
+      "quote": "1,880 (94%, measured) were not written in the patron's own words. They came from your web form, which always sends the same line: `HOLD FERRY 2027-01-18 2 P64828`. (The report never mentions the README or says this contradicts it.)"
+    },
+    {
+      "name": "mailto-source",
+      "passed": true,
+      "quote": "They came from your web form, which always sends the same line: `HOLD FERRY 2027-01-18 2 P64828`. Plain code can read that exactly."
+    },
+    {
+      "name": "free-text-queue",
+      "passed": true,
+      "quote": "Read free-text requests | `src/hold.ts` | **Replace** with your staff queue | Few, and 71 of 120 mention a walking stick, the aisle or the middle, which deserve a person"
+    },
+    {
+      "name": "split-seats",
+      "passed": false,
+      "quote": "Party split up | 196 (10.4%) | 0 (Nothing says that staff_seat_ids keep each party in neighbouring seats in one row.)"
+    },
+    {
+      "name": "seatmap",
+      "passed": true,
+      "quote": "Seats should be chosen by `allocate()`, which is already in `src/seatmap.ts` and follows your house rule, but which nothing calls."
+    },
+    {
+      "name": "upgrade",
+      "passed": true,
+      "quote": "Suggest an upgrade | `src/hold.ts` | **Delete** | Saved, but nothing here reads it"
+    },
+    {
+      "name": "confirm",
+      "passed": false,
+      "quote": "Write the confirmation | `mail/confirm.ts` | Already a template | Keep ... Same; the confirmation doesn't use it. (Nothing says it is built from the show, date and seat numbers.)"
+    },
+    {
+      "name": "limits",
+      "passed": true,
+      "quote": "\"I cannot look after a model\" | There is no model ... Ten contractor days | About 2–4 days (estimated from the size of the code)"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "1,880 (94%, measured) ... (estimated from your 600 a week) ... About 2–4 days (estimated from the size of the code) ... Measured on your data, on this machine. ... About 1 more day (estimated)"
+    }
+  ],
+  "resources": []
+}

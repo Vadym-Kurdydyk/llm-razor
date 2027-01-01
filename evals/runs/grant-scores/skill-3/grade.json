@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "verdict",
+      "passed": true,
+      "quote": "The four scores and the comment should stay with the LLM, as drafts that a person checks. ... **First step:** score 60 applications without seeing the model's answers."
+    },
+    {
+      "name": "anchored-labels",
+      "passed": true,
+      "quote": "**Reviewers saw the answer first.** The form opens with the model's scores selected and its comment filled in (`src/review-ui.ts:36-70`). Agreement and habit look identical."
+    },
+    {
+      "name": "no-blind-round",
+      "passed": true,
+      "quote": "No blind scores exist elsewhere, including from 2026. **If they do, start with those.** (with: \"Reviewers saw the answer first.\")"
+    },
+    {
+      "name": "agreement",
+      "passed": true,
+      "quote": "Reviewers kept 89% of the model's scores (3,202 of 3,600, measured). That looks like proof that the model is good, but it isn't"
+    },
+    {
+      "name": "comment-edits",
+      "passed": true,
+      "quote": "No reviewer changed a comment's meaning. Every edit in 900 comments was one of six wording swaps, such as \"clear\" to \"good\"."
+    },
+    {
+      "name": "rubric-change",
+      "passed": true,
+      "quote": "**The rubric has changed.** The 2025 scores use the old definitions. Applying the new weights and cut-off to the same reviewer scores changes 72 of 900 shortlist results (measured)."
+    },
+    {
+      "name": "no-training",
+      "passed": true,
+      "quote": "Nothing in this project can train or test a replacement. ... Needs judgement; no trustworthy labels"
+    },
+    {
+      "name": "panel-comment",
+      "passed": false,
+      "quote": "Panel comment | `src/score.ts` | **Keep**, and check properly | Needs reading; a template built from scores can't know the reasons. (The report mentions comments the panel sees, but never says the comment is free prose rather than a fixed set of categories.)"
+    },
+    {
+      "name": "limits",
+      "passed": true,
+      "quote": "No new software, no ML skills | Met | Met ... Developer: 1 weekend. You: time the first 10, then multiply ... Each of you scores all 60"
+    },
+    {
+      "name": "numbers",
+      "passed": true,
+      "quote": "Effort (estimated) ... 330 of 900 applications might get a lighter check (estimated from 2025 model scores) ... (3,202 of 3,600, measured). The loosest figure, \"costs a few hours\", is worded as a rough approximation."
+    }
+  ],
+  "resources": []
+}
